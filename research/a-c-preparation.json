@@ -23,7 +23,7 @@
     },
     "secondaryNameCrosscheck": {
       "url": "https://github.com/DawnbrandBots/yaml-yugi",
-      "note": "Convenience cross-check only; not a substitute for the official Japanese card database."
+      "note": "Japanese-name candidate source only; 193 card entries matched on English name. Official database remains the authority and most candidates still need direct verification."
     }
   },
   "editorialRulesDraft": [
@@ -37,7 +37,7 @@
     {
       "englishName": "4-Starred Ladybug of Doom",
       "japaneseNameCandidate": "死の４つ星てんとう虫",
-      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "japaneseNameStatus": "公式DB確認済み",
       "role": "短い裁定の見本",
       "sourceType": "Netrep Rulings",
       "summaryDraft": "リバース効果の解決時に、相手フィールド上でレベル４のモンスターを全て破壊する。",
@@ -49,12 +49,13 @@
       ],
       "sourceUrl": "https://www.goatformat.com/rulings1.html",
       "sourceLocator": "4-STARRED LADYBUG OF DOOM > Netrep Rulings",
-      "status": "文章・公式名ともに見本用ドラフト"
+      "status": "文章・公式名ともに見本用ドラフト",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5139&ope=2&request_locale=ja"
     },
     {
       "englishName": "Change of Heart",
       "japaneseNameCandidate": "心変わり",
-      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "japaneseNameStatus": "公式DB確認済み",
       "role": "Q&Aが多いカードの見本",
       "sourceType": "Individual Card FAQs / Netrep Rulings / Netrep Q&As",
       "summaryDraft": "対象モンスターのコントロールをエンドフェイズまで得ます。エンドフェイズに相手フィールドへ戻し、戻す際の表示形式は自分が最後にコントロールしていた時点のものを引き継ぎます。奪ったモンスターはアドバンス召喚のためのリリースや、他のカードの効果に使用できます。",
@@ -78,12 +79,13 @@
       ],
       "sourceUrl": "https://www.goatformat.com/rulings1.html",
       "sourceLocator": "CHANGE OF HEART > Individual Card FAQs / Netrep Rulings / Netrep Q&As",
-      "status": "文章・公式名ともに見本用ドラフト"
+      "status": "文章・公式名ともに見本用ドラフト",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=4860&ope=2&request_locale=ja"
     },
     {
       "englishName": "Cost Down",
       "japaneseNameCandidate": "コストダウン",
-      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "japaneseNameStatus": "公式DB確認済み",
       "role": "当時の処理・資料差を含む見本",
       "sourceType": "Individual Card FAQs / Netrep Rulings / Netrep Q&As",
       "summaryDraft": "手札のモンスターのレベルを２つ下げる処理は、そのモンスターを召喚した後もエンドフェイズまで適用されます。資料には儀式召喚時のレベル合計の扱いについて記載の揺れがあるため、結論を一本化せず、根拠の階層と食い違いを併記する案です。",
@@ -95,7 +97,8 @@
       ],
       "sourceUrl": "https://www.goatformat.com/rulings1.html",
       "sourceLocator": "COST DOWN > Individual Card FAQs / Netrep Rulings / Netrep Q&As",
-      "status": "要確認を含む見本用ドラフト"
+      "status": "要確認を含む見本用ドラフト",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5575&ope=2&request_locale=ja"
     }
   ],
   "entries": [
@@ -104,449 +107,601 @@
       "sourceName": "3-HUMP LACOODA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "3-Hump Lacooda",
+      "japaneseNameCandidate": "みつこぶラクーダ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/86988864.yaml"
     },
     {
       "sourceOrder": 2,
       "sourceName": "4-STARRED LADYBUG OF DOOM",
       "entryType": "card",
       "japaneseOfficialName": "死の４つ星てんとう虫",
-      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "文章・公式名ともに見本用ドラフト",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "4-Starred Ladybug of Doom",
+      "japaneseNameCandidate": "死の４つ星てんとう虫",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/83994646.yaml",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5139&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 3,
       "sourceName": "7",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "7",
+      "japaneseNameCandidate": "７",
+      "nameMappingNote": "公式DBでは表示名の読みが「セブン」。GoatFormat見出しは半角の7。",
+      "japaneseReading": "セブン",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=6053&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 4,
       "sourceName": "7 COMPLETED",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "7 Completed",
+      "japaneseNameCandidate": "７カード",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/86198326.yaml"
     },
     {
       "sourceOrder": 5,
       "sourceName": "8-CLAWS SCORPION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "8-Claws Scorpion",
+      "japaneseNameCandidate": "八つ手サソリ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/14261867.yaml"
     },
     {
       "sourceOrder": 6,
       "sourceName": "A CAT OF ILL OMEN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Cat of Ill Omen",
+      "japaneseNameCandidate": "不幸を告げる黒猫",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/24140059.yaml"
     },
     {
       "sourceOrder": 7,
       "sourceName": "A DEAL WITH DARK RULER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Deal with Dark Ruler",
+      "japaneseNameCandidate": "デーモンとの駆け引き",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/06850209.yaml"
     },
     {
       "sourceOrder": 8,
       "sourceName": "A FEATHER OF THE PHOENIX",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Feather of the Phoenix",
+      "japaneseNameCandidate": "鳳凰神の羽根",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/49140998.yaml"
     },
     {
       "sourceOrder": 9,
       "sourceName": "A FEINT PLAN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Feint Plan",
+      "japaneseNameCandidate": "陽動作戦",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/68170903.yaml"
     },
     {
       "sourceOrder": 10,
       "sourceName": "A HERO EMERGES",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Hero Emerges",
+      "japaneseNameCandidate": "ヒーロー見参",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/21597117.yaml"
     },
     {
       "sourceOrder": 11,
       "sourceName": "A LEGENDARY OCEAN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Legendary Ocean",
+      "japaneseNameCandidate": "伝説の都 アトランティス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/00295517.yaml"
     },
     {
       "sourceOrder": 12,
       "sourceName": "A MAN WITH WDJAT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Man with Wdjat",
+      "japaneseNameCandidate": "ウジャト眼を持つ男",
+      "nameMappingNote": "二次データ一致。公式DB未確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 13,
       "sourceName": "A RIVAL APPEARS!",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Rival Appears!",
+      "japaneseNameCandidate": "ライバル登場！",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/05728014.yaml"
     },
     {
       "sourceOrder": 14,
       "sourceName": "A WINGBEAT OF GIANT DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A Wingbeat of Giant Dragon",
+      "japaneseNameCandidate": "巨竜の羽ばたき",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/28596933.yaml"
     },
     {
       "sourceOrder": 15,
       "sourceName": "ABARE USHIONI",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Abare Ushioni",
+      "japaneseNameCandidate": "暴れ牛鬼",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/89718302.yaml"
     },
     {
       "sourceOrder": 16,
       "sourceName": "ABSOLUTE END",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Absolute End",
+      "japaneseNameCandidate": "絶体絶命",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/27744077.yaml"
     },
     {
       "sourceOrder": 17,
       "sourceName": "ABSORBING KID FROM THE SKY",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Absorbing Kid from the Sky",
+      "japaneseNameCandidate": "吸収天児",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/49771608.yaml"
     },
     {
       "sourceOrder": 18,
       "sourceName": "ABYSSAL DESIGNATOR",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Abyssal Designator",
+      "japaneseNameCandidate": "深淵の指名者",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/89801755.yaml"
     },
     {
       "sourceOrder": 19,
       "sourceName": "ACID TRAP HOLE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Acid Trap Hole",
+      "japaneseNameCandidate": "硫酸のたまった落とし穴",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/41356845.yaml"
     },
     {
       "sourceOrder": 20,
       "sourceName": "ADHESION TRAP HOLE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Adhesion Trap Hole",
+      "japaneseNameCandidate": "粘着落とし穴",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/62325062.yaml"
     },
     {
       "sourceOrder": 21,
       "sourceName": "AFTER THE STRUGGLE (f.k.a. AFTER GENOCIDE)",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "After the Struggle",
+      "japaneseNameCandidate": "ジェノサイド・ウォー",
+      "nameMappingNote": "公式DBの日本語名と英語名が直訳関係にないため要注意。",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5394&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 22,
       "sourceName": "AGIDO",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Agido",
+      "japaneseNameCandidate": "アギド",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/16135253.yaml"
     },
     {
       "sourceOrder": 23,
       "sourceName": "AIRKNIGHT PARSHATH",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Airknight Parshath",
+      "japaneseNameCandidate": "天空騎士パーシアス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/18036057.yaml"
     },
     {
       "sourceOrder": 24,
       "sourceName": "ALTAR FOR TRIBUTE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Altar for Tribute",
+      "japaneseNameCandidate": "生贄の祭壇",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/21070956.yaml"
     },
     {
       "sourceOrder": 25,
       "sourceName": "AMAZONESS ARCHERS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amazoness Archers",
+      "japaneseNameCandidate": "アマゾネスの弩弓隊",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/67987611.yaml"
     },
     {
       "sourceOrder": 26,
       "sourceName": "AMAZONESS BLOWPIPER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amazoness Blowpiper",
+      "japaneseNameCandidate": "アマゾネスの吹き矢兵",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/73574678.yaml"
     },
     {
       "sourceOrder": 27,
       "sourceName": "AMAZONESS CHAIN MASTER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amazoness Chain Master",
+      "japaneseNameCandidate": "アマゾネスの鎖使い",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/29654737.yaml"
     },
     {
       "sourceOrder": 28,
       "sourceName": "AMAZONESS FIGHTER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amazoness Fighter",
+      "japaneseNameCandidate": "アマゾネスの格闘戦士",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/55821894.yaml"
     },
     {
       "sourceOrder": 29,
       "sourceName": "AMAZONESS PALADIN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amazoness Paladin",
+      "japaneseNameCandidate": "アマゾネスの聖戦士",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/47480070.yaml"
     },
     {
       "sourceOrder": 30,
       "sourceName": "AMAZONESS SPELLCASTER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amazoness Spellcaster",
+      "japaneseNameCandidate": "アマゾネスの呪詛師",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/81325903.yaml"
     },
     {
       "sourceOrder": 31,
       "sourceName": "AMAZONESS SWORDS WOMAN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amazoness Swords Woman",
+      "japaneseNameCandidate": "アマゾネスの剣士",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/94004268.yaml"
     },
     {
       "sourceOrder": 32,
       "sourceName": "AMAZONESS TIGER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amazoness Tiger",
+      "japaneseNameCandidate": "アマゾネスペット虎",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/10979723.yaml"
     },
     {
       "sourceOrder": 33,
       "sourceName": "AMEBA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Ameba",
+      "japaneseNameCandidate": "アメーバ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/95174353.yaml"
     },
     {
       "sourceOrder": 34,
       "sourceName": "AMPHIBIOUS BUGROTH MK-3",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amphibious Bugroth MK-3",
+      "japaneseNameCandidate": "水陸両用バグロス Ｍｋ－３",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/64342551.yaml"
     },
     {
       "sourceOrder": 35,
       "sourceName": "AMPLIFIER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Amplifier",
+      "japaneseNameCandidate": "電脳増幅器",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/00303660.yaml"
     },
     {
       "sourceOrder": 36,
       "sourceName": "AN OWL OF LUCK",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "An Owl of Luck",
+      "japaneseNameCandidate": "幸運を告げるフクロウ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/23927567.yaml"
     },
     {
       "sourceOrder": 37,
       "sourceName": "ANCIENT GEAR BEAST",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Ancient Gear Beast",
+      "japaneseNameCandidate": "古代の機械獣",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/10509340.yaml"
     },
     {
       "sourceOrder": 38,
       "sourceName": "ANCIENT GEAR GOLEM",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Ancient Gear Golem",
+      "japaneseNameCandidate": "古代の機械巨人",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/83104731.yaml"
     },
     {
       "sourceOrder": 39,
       "sourceName": "ANCIENT TELESCOPE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Ancient Telescope",
+      "japaneseNameCandidate": "古代の遠眼鏡",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/17092736.yaml"
     },
     {
       "sourceOrder": 40,
       "sourceName": "ANDRO SPHINX",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Andro Sphinx",
+      "japaneseNameCandidate": "アンドロ・スフィンクス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/15013468.yaml"
     },
     {
       "sourceOrder": 41,
       "sourceName": "ANTE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Ante",
+      "japaneseNameCandidate": "アンティ勝負",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/34236961.yaml"
     },
     {
       "sourceOrder": 42,
       "sourceName": "ANTI-AIRCRAFT FLOWER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Anti-Aircraft Flower",
+      "japaneseNameCandidate": "対空放花",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/65064143.yaml"
     },
     {
       "sourceOrder": 43,
       "sourceName": "ANTI-SPELL",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Anti-Spell",
+      "japaneseNameCandidate": "対抗魔術",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/53112492.yaml"
     },
     {
       "sourceOrder": 44,
       "sourceName": "ANTI-SPELL FRAGRANCE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Anti-Spell Fragrance",
+      "japaneseNameCandidate": "魔封じの芳香",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/58921041.yaml"
     },
     {
       "sourceOrder": 45,
       "sourceName": "APPRENTICE MAGICIAN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Apprentice Magician",
+      "japaneseNameCandidate": "見習い魔術師",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/09156135.yaml"
     },
     {
       "sourceOrder": 46,
       "sourceName": "APPROPRIATE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Appropriate",
+      "japaneseNameCandidate": "便乗",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/48539234.yaml"
     },
     {
       "sourceOrder": 47,
       "sourceName": "AQUA SPIRIT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Aqua Spirit",
+      "japaneseNameCandidate": "水の精霊 アクエリア",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/40916023.yaml"
     },
     {
       "sourceOrder": 48,
       "sourceName": "ARCANE ARCHER OF THE FOREST",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Arcane Archer of the Forest",
+      "japaneseNameCandidate": "深緑の魔弓使い",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/55001420.yaml"
     },
     {
       "sourceOrder": 49,
       "sourceName": "ARCHFIEND OF GILFER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Archfiend of Gilfer",
+      "japaneseNameCandidate": "暗黒魔族ギルファー・デーモン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/50287060.yaml"
     },
     {
       "sourceOrder": 50,
       "sourceName": "ARCHFIENDS",
       "entryType": "group",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
-      "rulingResearchStatus": "未着手",
+      "japaneseNameStatus": "カード群の見出し（個別カードではない）",
+      "rulingResearchStatus": "個別収録対象外",
       "sourceUrl": "https://www.goatformat.com/rulings1.html"
     },
     {
@@ -554,1431 +709,1957 @@
       "sourceName": "ARCHFIEND'S OATH",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Archfiend's Oath",
+      "japaneseNameCandidate": "デーモンの宣告",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/22796548.yaml"
     },
     {
       "sourceOrder": 52,
       "sourceName": "ARCHFIEND'S ROAR",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Archfiend's Roar",
+      "japaneseNameCandidate": "デーモンの雄叫び",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/56246017.yaml"
     },
     {
       "sourceOrder": 53,
       "sourceName": "ARCHLORD ZERATO",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Archlord Zerato",
+      "japaneseNameCandidate": "大天使ゼラート",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/18378582.yaml"
     },
     {
       "sourceOrder": 54,
       "sourceName": "ARMED DRAGON LV5",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Armed Dragon LV5",
+      "japaneseNameCandidate": "アームド・ドラゴン ＬＶ５",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/46384672.yaml"
     },
     {
       "sourceOrder": 55,
       "sourceName": "ARMED DRAGON LV7",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Armed Dragon LV7",
+      "japaneseNameCandidate": "アームド・ドラゴン ＬＶ７",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/73879377.yaml"
     },
     {
       "sourceOrder": 56,
       "sourceName": "ARMED NINJA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Armed Ninja",
+      "japaneseNameCandidate": "青い忍者",
+      "nameMappingNote": "二次データ一致。公式DB未確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 57,
       "sourceName": "ARMED SAMURAI - BEN KEI",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Armed Samurai - Ben Kei",
+      "japaneseNameCandidate": "重装武者－ベン・ケイ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/84430950.yaml"
     },
     {
       "sourceOrder": 58,
       "sourceName": "ARMOR EXE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Armor Exe",
+      "japaneseNameCandidate": "魔導アーマー エグゼ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/07180418.yaml"
     },
     {
       "sourceOrder": 59,
       "sourceName": "ARMORED GLASS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Armored Glass",
+      "japaneseNameCandidate": "ガラスの鎧",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/36868108.yaml"
     },
     {
       "sourceOrder": 60,
       "sourceName": "ARRAY OF REVEALING LIGHT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Array of Revealing Light",
+      "japaneseNameCandidate": "光の護封陣",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/69296555.yaml"
     },
     {
       "sourceOrder": 61,
       "sourceName": "ARSENAL BUG",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Arsenal Bug",
+      "japaneseNameCandidate": "アーマード・フライ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/42364374.yaml"
     },
     {
       "sourceOrder": 62,
       "sourceName": "ARSENAL ROBBER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Arsenal Robber",
+      "japaneseNameCandidate": "武器庫荒らし",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/55348096.yaml"
     },
     {
       "sourceOrder": 63,
       "sourceName": "ARSENAL SUMMONER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Arsenal Summoner",
+      "japaneseNameCandidate": "ウェポンサモナー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/85489096.yaml"
     },
     {
       "sourceOrder": 64,
       "sourceName": "ASSAULT ON GHQ",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Assault on GHQ",
+      "japaneseNameCandidate": "本陣強襲",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/62633180.yaml"
     },
     {
       "sourceOrder": 65,
       "sourceName": "ASTRAL BARRIER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Astral Barrier",
+      "japaneseNameCandidate": "アストラルバリア",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/37053871.yaml"
     },
     {
       "sourceOrder": 66,
       "sourceName": "ASURA PRIEST",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Asura Priest",
+      "japaneseNameCandidate": "阿修羅",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/02134346.yaml"
     },
     {
       "sourceOrder": 67,
       "sourceName": "ASWAN APPARITION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Aswan Apparition",
+      "japaneseNameCandidate": "アスワンの亡霊",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/88236094.yaml"
     },
     {
       "sourceOrder": 68,
       "sourceName": "A-TEAM: TRAP DISPOSAL UNIT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "A-Team: Trap Disposal Unit",
+      "japaneseNameCandidate": "トラップ処理班 Aチーム",
+      "nameMappingNote": "公式DB確認済み。",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=6202&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 69,
       "sourceName": "ATTACK AND RECEIVE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Attack and Receive",
+      "japaneseNameCandidate": "白兵戦",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/63689843.yaml"
     },
     {
       "sourceOrder": 70,
       "sourceName": "ATOMIC FIREFLY",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Atomic Firefly",
+      "japaneseNameCandidate": "原子ホタル",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/87340664.yaml"
     },
     {
       "sourceOrder": 71,
       "sourceName": "AUSSA THE EARTH CHARMER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Aussa the Earth Charmer",
+      "japaneseNameCandidate": "地霊使いアウス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/37970940.yaml"
     },
     {
       "sourceOrder": 72,
       "sourceName": "AUTONOMOUS ACTION UNIT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Autonomous Action Unit",
+      "japaneseNameCandidate": "自律行動ユニット",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/71453557.yaml"
     },
     {
       "sourceOrder": 73,
       "sourceName": "AVATAR OF THE POT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Avatar of The Pot",
+      "japaneseNameCandidate": "壺魔神",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/99284890.yaml"
     },
     {
       "sourceOrder": 74,
       "sourceName": "AXE OF DESPAIR",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Axe of Despair",
+      "japaneseNameCandidate": "デーモンの斧",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/40619825.yaml"
     },
     {
       "sourceOrder": 75,
       "sourceName": "B.E.S. CRYSTAL CORE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "B.E.S. Crystal Core",
+      "japaneseNameCandidate": "巨大戦艦 クリスタル・コア",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/22790789.yaml"
     },
     {
       "sourceOrder": 76,
       "sourceName": "B. SKULL DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Black Skull Dragon",
+      "japaneseNameCandidate": "ブラック・デーモンズ・ドラゴン",
+      "nameMappingNote": "GoatFormat見出しの旧英語表記から公式DBの現行英語名へ対応付け。",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=4223&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 77,
       "sourceName": "BACKFIRE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Backfire",
+      "japaneseNameCandidate": "バックファイア",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/82705573.yaml"
     },
     {
       "sourceOrder": 78,
       "sourceName": "BACKUP SOLDIER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Backup Soldier",
+      "japaneseNameCandidate": "補充要員",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/36280194.yaml"
     },
     {
       "sourceOrder": 79,
       "sourceName": "BAD REACTION TO SIMOCHI",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bad Reaction to Simochi",
+      "japaneseNameCandidate": "シモッチによる副作用",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/40633297.yaml"
     },
     {
       "sourceOrder": 80,
       "sourceName": "BAIT DOLL",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bait Doll",
+      "japaneseNameCandidate": "おとり人形",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/07165085.yaml"
     },
     {
       "sourceOrder": 81,
       "sourceName": "BALLISTA OF RAMPART SMASHING",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Ballista of Rampart Smashing",
+      "japaneseNameCandidate": "城壁壊しの大槍",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/00242146.yaml"
     },
     {
       "sourceOrder": 82,
       "sourceName": "BALLOON LIZARD",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Balloon Lizard",
+      "japaneseNameCandidate": "バルーン・リザード",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/39892082.yaml"
     },
     {
       "sourceOrder": 83,
       "sourceName": "BANISHER OF THE LIGHT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Banisher of the Light",
+      "japaneseNameCandidate": "光の追放者",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/61528025.yaml"
     },
     {
       "sourceOrder": 84,
       "sourceName": "BANNER OF COURAGE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Banner of Courage",
+      "japaneseNameCandidate": "勇気の旗印",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/10012614.yaml"
     },
     {
       "sourceOrder": 85,
       "sourceName": "BARK OF DARK RULER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bark of Dark Ruler",
+      "japaneseNameCandidate": "冥王の咆哮",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/41925941.yaml"
     },
     {
       "sourceOrder": 86,
       "sourceName": "BARREL BEHIND THE DOOR",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Barrel Behind the Door",
+      "japaneseNameCandidate": "地獄の扉越し銃",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/78783370.yaml"
     },
     {
       "sourceOrder": 87,
       "sourceName": "BARREL DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Barrel Dragon",
+      "japaneseNameCandidate": "リボルバー・ドラゴン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/81480460.yaml"
     },
     {
       "sourceOrder": 88,
       "sourceName": "BATTERYMAN C",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Batteryman C",
+      "japaneseNameCandidate": "電池メン－単二型",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/19733961.yaml"
     },
     {
       "sourceOrder": 89,
       "sourceName": "BATTLE-SCARRED",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Battle-Scarred",
+      "japaneseNameCandidate": "血の刻印",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/94463200.yaml"
     },
     {
       "sourceOrder": 90,
       "sourceName": "BAZOO THE SOUL-EATER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bazoo the Soul-Eater",
+      "japaneseNameCandidate": "魂を喰らう者 バズー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/40133511.yaml"
     },
     {
       "sourceOrder": 91,
       "sourceName": "BEAST FANGS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Beast Fangs",
+      "japaneseNameCandidate": "猛獣の歯",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/46009906.yaml"
     },
     {
       "sourceOrder": 92,
       "sourceName": "BEAST SOUL SWAP",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Beast Soul Swap",
+      "japaneseNameCandidate": "キャトルミューティレーション",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/35149085.yaml"
     },
     {
       "sourceOrder": 93,
       "sourceName": "BECKONING LIGHT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Beckoning Light",
+      "japaneseNameCandidate": "光の召集",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/16255442.yaml"
     },
     {
       "sourceOrder": 94,
       "sourceName": "BEGONE, KNAVE!",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Begone, Knave!",
+      "japaneseNameCandidate": "門前払い",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/20374520.yaml"
     },
     {
       "sourceOrder": 95,
       "sourceName": "BEHEMOTH THE KING OF ALL ANIMALS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Behemoth the King of All Animals",
+      "japaneseNameCandidate": "百獣王 ベヒーモス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/22996376.yaml"
     },
     {
       "sourceOrder": 96,
       "sourceName": "BERSERK DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Berserk Dragon",
+      "japaneseNameCandidate": "バーサーク・デッド・ドラゴン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/85605684.yaml"
     },
     {
       "sourceOrder": 97,
       "sourceName": "BERSERK GORILLA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Berserk Gorilla",
+      "japaneseNameCandidate": "怒れる類人猿",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/39168895.yaml"
     },
     {
       "sourceOrder": 98,
       "sourceName": "BIG BANG SHOT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Big Bang Shot",
+      "japaneseNameCandidate": "ビッグバン・シュート",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/61127349.yaml"
     },
     {
       "sourceOrder": 99,
       "sourceName": "BIG BURN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Big Burn",
+      "japaneseNameCandidate": "大火葬",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/95472621.yaml"
     },
     {
       "sourceOrder": 100,
       "sourceName": "BIG EYE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Big Eye",
+      "japaneseNameCandidate": "大王目玉",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/16768387.yaml"
     },
     {
       "sourceOrder": 101,
       "sourceName": "BIG SHIELD GARDNA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Big Shield Gardna",
+      "japaneseNameCandidate": "ビッグ・シールド・ガードナー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/65240384.yaml"
     },
     {
       "sourceOrder": 102,
       "sourceName": "BIG WAVE SMALL WAVE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Big Wave Small Wave",
+      "japaneseNameCandidate": "大波小波",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/51562916.yaml"
     },
     {
       "sourceOrder": 103,
       "sourceName": "BIG-TUSKED MAMMOTH",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Big-Tusked Mammoth",
+      "japaneseNameCandidate": "ビッグホーン・マンモス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/59380081.yaml"
     },
     {
       "sourceOrder": 104,
       "sourceName": "BIRDFACE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Birdface",
+      "japaneseNameCandidate": "バード・フェイス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/45547649.yaml"
     },
     {
       "sourceOrder": 105,
       "sourceName": "BITE SHOES",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bite Shoes",
+      "japaneseNameCandidate": "朱い靴",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/50122883.yaml"
     },
     {
       "sourceOrder": 106,
       "sourceName": "BLACK LUSTER SOLDIER - ENVOY OF THE BEGINNING",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Black Luster Soldier - Envoy of the Beginning",
+      "japaneseNameCandidate": "カオス・ソルジャー －開闢の使者－",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/72989439.yaml"
     },
     {
       "sourceOrder": 107,
       "sourceName": "BLACK PENDANT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Black Pendant",
+      "japaneseNameCandidate": "黒いペンダント",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/65169794.yaml"
     },
     {
       "sourceOrder": 108,
       "sourceName": "BLACK TYRANNO",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Black Tyranno",
+      "japaneseNameCandidate": "暗黒恐獣",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/38670435.yaml"
     },
     {
       "sourceOrder": 109,
       "sourceName": "BLADE KNIGHT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blade Knight",
+      "japaneseNameCandidate": "ブレイドナイト",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/39507162.yaml"
     },
     {
       "sourceOrder": 110,
       "sourceName": "BLAST HELD BY A TRIBUTE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blast Held by a Tribute",
+      "japaneseNameCandidate": "生贄の抱く爆弾",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/89041555.yaml"
     },
     {
       "sourceOrder": 111,
       "sourceName": "BLAST JUGGLER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blast Juggler",
+      "japaneseNameCandidate": "ミスター・ボンバー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/70138455.yaml"
     },
     {
       "sourceOrder": 112,
       "sourceName": "BLAST MAGICIAN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blast Magician",
+      "japaneseNameCandidate": "ブラッド・マジシャン－煉獄の魔術師－",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/21051146.yaml"
     },
     {
       "sourceOrder": 113,
       "sourceName": "BLAST WITH CHAIN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blast with Chain",
+      "japaneseNameCandidate": "鎖付き爆弾",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/98239899.yaml"
     },
     {
       "sourceOrder": 114,
       "sourceName": "BLASTING THE RUINS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blasting the Ruins",
+      "japaneseNameCandidate": "残骸爆破",
+      "nameMappingNote": "二次データ一致。公式DB未確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 115,
       "sourceName": "BLIND DESTRUCTION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blind Destruction",
+      "japaneseNameCandidate": "無差別破壊",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/32015116.yaml"
     },
     {
       "sourceOrder": 116,
       "sourceName": "BLINDLY LOYAL GOBLIN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blindly Loyal Goblin",
+      "japaneseNameCandidate": "盲信するゴブリン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/35215622.yaml"
     },
     {
       "sourceOrder": 117,
       "sourceName": "BLOWBACK DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blowback Dragon",
+      "japaneseNameCandidate": "ブローバック・ドラゴン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/25551951.yaml"
     },
     {
       "sourceOrder": 118,
       "sourceName": "BLUE-EYES TOON DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Blue-Eyes Toon Dragon",
+      "japaneseNameCandidate": "ブルーアイズ・トゥーン・ドラゴン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/53183600.yaml"
     },
     {
       "sourceOrder": 119,
       "sourceName": "BOAR SOLDIER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Boar Soldier",
+      "japaneseNameCandidate": "ボア・ソルジャー",
+      "nameMappingNote": "公式DB表記の中黒を要再確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 120,
       "sourceName": "BOOK OF LIFE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Book of Life",
+      "japaneseNameCandidate": "生者の書－禁断の呪術－",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/02204140.yaml"
     },
     {
       "sourceOrder": 121,
       "sourceName": "BOOK OF MOON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Book of Moon",
+      "japaneseNameCandidate": "月の書",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/14087893.yaml"
     },
     {
       "sourceOrder": 122,
       "sourceName": "BOOK OF SECRET ARTS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Book of Secret Arts",
+      "japaneseNameCandidate": "秘術の書",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/91595718.yaml"
     },
     {
       "sourceOrder": 123,
       "sourceName": "BOOK OF TAIYOU",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Book of Taiyou",
+      "japaneseNameCandidate": "太陽の書",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/38699854.yaml"
     },
     {
       "sourceOrder": 124,
       "sourceName": "BOTTOMLESS SHIFTING SAND",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bottomless Shifting Sand",
+      "japaneseNameCandidate": "底なし流砂",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/76532077.yaml"
     },
     {
       "sourceOrder": 125,
       "sourceName": "BOTTOMLESS TRAP HOLE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bottomless Trap Hole",
+      "japaneseNameCandidate": "奈落の落とし穴",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/29401950.yaml"
     },
     {
       "sourceOrder": 126,
       "sourceName": "BOWGANIAN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bowganian",
+      "japaneseNameCandidate": "ボーガニアン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/52090844.yaml"
     },
     {
       "sourceOrder": 127,
       "sourceName": "BRAIN CONTROL",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Brain Control",
+      "japaneseNameCandidate": "洗脳－ブレインコントロール",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/87910978.yaml"
     },
     {
       "sourceOrder": 128,
       "sourceName": "BRAIN JACKER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Brain Jacker",
+      "japaneseNameCandidate": "ブレイン・ジャッカー",
+      "nameMappingNote": "二次データ一致。公式DB未確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 129,
       "sourceName": "BREAKER THE MAGICAL WARRIOR",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Breaker the Magical Warrior",
+      "japaneseNameCandidate": "魔導戦士 ブレイカー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/71413901.yaml"
     },
     {
       "sourceOrder": 130,
       "sourceName": "BUBBLE CRASH",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bubble Crash",
+      "japaneseNameCandidate": "バブル・クラッシュ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/61622107.yaml"
     },
     {
       "sourceOrder": 131,
       "sourceName": "BUBBLE SHUFFLE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Bubble Shuffle",
+      "japaneseNameCandidate": "バブル・シャッフル",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/61968753.yaml"
     },
     {
       "sourceOrder": 132,
       "sourceName": "BURNING ALGAE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Burning Algae",
+      "japaneseNameCandidate": "燃える藻",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/41859700.yaml"
     },
     {
       "sourceOrder": 133,
       "sourceName": "BURNING BEAST",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Burning Beast",
+      "japaneseNameCandidate": "灼岩魔獣",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/59364406.yaml"
     },
     {
       "sourceOrder": 134,
       "sourceName": "BURNING LAND",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Burning Land",
+      "japaneseNameCandidate": "燃えさかる大地",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/24294108.yaml"
     },
     {
       "sourceOrder": 135,
       "sourceName": "BURST BREATH",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Burst Breath",
+      "japaneseNameCandidate": "バーストブレス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/80163754.yaml"
     },
     {
       "sourceOrder": 136,
       "sourceName": "BURST STREAM OF DESTRUCTION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Burst Stream of Destruction",
+      "japaneseNameCandidate": "滅びの爆裂疾風弾",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/17655904.yaml"
     },
     {
       "sourceOrder": 137,
       "sourceName": "BUSTER BLADER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Buster Blader",
+      "japaneseNameCandidate": "バスター・ブレイダー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/78193831.yaml"
     },
     {
       "sourceOrder": 138,
       "sourceName": "BUSTER RANCHER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Buster Rancher",
+      "japaneseNameCandidate": "バスターランチャー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/84740193.yaml"
     },
     {
       "sourceOrder": 139,
       "sourceName": "BUTTERFLY DAGGER - ELMA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Butterfly Dagger - Elma",
+      "japaneseNameCandidate": "蝶の短剣－エルマ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/69243953.yaml"
     },
     {
       "sourceOrder": 140,
       "sourceName": "BYSER SHOCK",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Byser Shock",
+      "japaneseNameCandidate": "バイサー・ショック",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/17597059.yaml"
     },
     {
       "sourceOrder": 141,
       "sourceName": "CALL OF THE HAUNTED",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Call of the Haunted",
+      "japaneseNameCandidate": "リビングデッドの呼び声",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/97077563.yaml"
     },
     {
       "sourceOrder": 142,
       "sourceName": "CALL OF THE MUMMY",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Call of the Mummy",
+      "japaneseNameCandidate": "ミイラの呼び声",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/04861205.yaml"
     },
     {
       "sourceOrder": 143,
       "sourceName": "CANNON SOLDIER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cannon Soldier",
+      "japaneseNameCandidate": "キャノン・ソルジャー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/11384280.yaml"
     },
     {
       "sourceOrder": 144,
       "sourceName": "CARD DESTRUCTION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Card Destruction",
+      "japaneseNameCandidate": "手札抹殺",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/72892473.yaml"
     },
     {
       "sourceOrder": 145,
       "sourceName": "CARD OF SAFE RETURN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Card of Safe Return",
+      "japaneseNameCandidate": "生還の宝札",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/57953380.yaml"
     },
     {
       "sourceOrder": 146,
       "sourceName": "CARD OF SANCTITY",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Card of Sanctity",
+      "japaneseNameCandidate": "天よりの宝札",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/42664989.yaml"
     },
     {
       "sourceOrder": 147,
       "sourceName": "CARD SHUFFLE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Card Shuffle",
+      "japaneseNameCandidate": "ショット・ガン・シャッフル",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/12183332.yaml"
     },
     {
       "sourceOrder": 148,
       "sourceName": "CASTLE OF DARK ILLUSIONS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Castle of Dark Illusions",
+      "japaneseNameCandidate": "闇晦ましの城",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/00062121.yaml"
     },
     {
       "sourceOrder": 149,
       "sourceName": "CASTLE WALLS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Castle Walls",
+      "japaneseNameCandidate": "城壁",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/44209392.yaml"
     },
     {
       "sourceOrder": 150,
       "sourceName": "CAT'S EAR TRIBE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cat's Ear Tribe",
+      "japaneseNameCandidate": "ネコ耳族",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/95841282.yaml"
     },
     {
       "sourceOrder": 151,
       "sourceName": "CATAPULT TURTLE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Catapult Turtle",
+      "japaneseNameCandidate": "カタパルト・タートル",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/95727991.yaml"
     },
     {
       "sourceOrder": 152,
       "sourceName": "CATNIPPED KITTY",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Catnipped Kitty",
+      "japaneseNameCandidate": "またたびキャット",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/96501677.yaml"
     },
     {
       "sourceOrder": 153,
       "sourceName": "CAVE DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cave Dragon",
+      "japaneseNameCandidate": "グランド・ドラゴン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/93220472.yaml"
     },
     {
       "sourceOrder": 154,
       "sourceName": "CEASEFIRE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Ceasefire",
+      "japaneseNameCandidate": "停戦協定",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/36468556.yaml"
     },
     {
       "sourceOrder": 155,
       "sourceName": "CEMETERY BOMB",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cemetary Bomb",
+      "japaneseNameCandidate": "セメタリー・ボム",
+      "nameMappingNote": "GoatFormat見出しはCemetery、公式DB英語名はCemetaryの綴り。",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=6148&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 156,
       "sourceName": "CENTRIFUGAL FIELD",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Centrifugal Field",
+      "japaneseNameCandidate": "遠心分離フィールド",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/01801154.yaml"
     },
     {
       "sourceOrder": 157,
       "sourceName": "CESTUS OF DAGLA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cestus of Dagla",
+      "japaneseNameCandidate": "ダグラの剣",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/28106077.yaml"
     },
     {
       "sourceOrder": 158,
       "sourceName": "CHAIN DESTRUCTION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chain Destruction",
+      "japaneseNameCandidate": "連鎖破壊",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/01248895.yaml"
     },
     {
       "sourceOrder": 159,
       "sourceName": "CHAIN DISAPPEARANCE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chain Disappearance",
+      "japaneseNameCandidate": "連鎖除外",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/57139487.yaml"
     },
     {
       "sourceOrder": 160,
       "sourceName": "CHAIN ENERGY",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chain Energy",
+      "japaneseNameCandidate": "魔力の枷",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/79323590.yaml"
     },
     {
       "sourceOrder": 161,
       "sourceName": "CHANGE OF HEART",
       "entryType": "card",
       "japaneseOfficialName": "心変わり",
-      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "文章・公式名ともに見本用ドラフト",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Change of Heart",
+      "japaneseNameCandidate": "心変わり",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/04031928.yaml",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=4860&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 162,
       "sourceName": "CHAOS COMMAND MAGICIAN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chaos Command Magician",
+      "japaneseNameCandidate": "カオス・マジシャン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/72630549.yaml"
     },
     {
       "sourceOrder": 163,
       "sourceName": "CHAOS EMPEROR DRAGON - ENVOY OF THE END",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chaos Emperor Dragon - Envoy of the End",
+      "japaneseNameCandidate": "混沌帝龍 －終焉の使者－",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/82301904.yaml"
     },
     {
       "sourceOrder": 164,
       "sourceName": "CHAOS NECROMANCER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chaos Necromancer",
+      "japaneseNameCandidate": "カオス・ネクロマンサー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/01434352.yaml"
     },
     {
       "sourceOrder": 165,
       "sourceName": "CHAOS SORCERER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chaos Sorcerer",
+      "japaneseNameCandidate": "カオス・ソーサラー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/09596126.yaml"
     },
     {
       "sourceOrder": 166,
       "sourceName": "CHAOSRIDER GUSTAPH",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chaosrider Gustaph",
+      "japaneseNameCandidate": "カオスライダー グスタフ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/47829960.yaml"
     },
     {
       "sourceOrder": 167,
       "sourceName": "CHARM OF SHABTI",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Charm of Shabti",
+      "japaneseNameCandidate": "シャブティのお守り",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/50412166.yaml"
     },
     {
       "sourceOrder": 168,
       "sourceName": "CHECKMATE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Checkmate",
+      "japaneseNameCandidate": "ディスカバード・アタック",
+      "nameMappingNote": "二次データ一致。公式DB未確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 169,
       "sourceName": "CHIRON THE MAGE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chiron the Mage",
+      "japaneseNameCandidate": "賢者ケイローン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/16956455.yaml"
     },
     {
       "sourceOrder": 170,
       "sourceName": "CHOPMAN THE DESPERATE OUTLAW",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chopman the Desperate Outlaw",
+      "japaneseNameCandidate": "凶悪犯－チョップマン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/40884383.yaml"
     },
     {
       "sourceOrder": 171,
       "sourceName": "CHOSEN ONE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Chosen One",
+      "japaneseNameCandidate": "選ばれし者",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/21888494.yaml"
     },
     {
       "sourceOrder": 172,
       "sourceName": "CLIFF THE TRAP REMOVER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Dark Scorpion - Cliff the Trap Remover",
+      "japaneseNameCandidate": "黒蠍－罠はずしのクリフ",
+      "nameMappingNote": "GoatFormat見出しにDark Scorpionが省略されている。",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5662&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 173,
       "sourceName": "COACH GOBLIN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Coach Goblin",
+      "japaneseNameCandidate": "鬼ゴブリン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/42541548.yaml"
     },
     {
       "sourceOrder": 174,
       "sourceName": "COBRA JAR",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cobra Jar",
+      "japaneseNameCandidate": "スネークポット",
+      "nameMappingNote": "二次データ一致。公式DB未確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 175,
       "sourceName": "COCKROACH KNIGHT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cockroach Knight",
+      "japaneseNameCandidate": "コカローチ・ナイト",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/33413638.yaml"
     },
     {
       "sourceOrder": 176,
       "sourceName": "COCOON OF EVOLUTION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cocoon of Evolution",
+      "japaneseNameCandidate": "進化の繭",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/40240595.yaml"
     },
     {
       "sourceOrder": 177,
       "sourceName": "COFFIN SELLER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Coffin Seller",
+      "japaneseNameCandidate": "棺桶売り",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/65830223.yaml"
     },
     {
       "sourceOrder": 178,
       "sourceName": "COLD WAVE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cold Wave",
+      "japaneseNameCandidate": "大寒波",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/60682203.yaml"
     },
     {
       "sourceOrder": 179,
       "sourceName": "COLLECTED POWER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Collected Power",
+      "japaneseNameCandidate": "力の集約",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/07565547.yaml"
     },
     {
       "sourceOrder": 180,
       "sourceName": "COMBINATION ATTACK",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Combination Attack",
+      "japaneseNameCandidate": "コンビネーション・アタック",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/08964854.yaml"
     },
     {
       "sourceOrder": 181,
       "sourceName": "COMMAND KNIGHT",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Command Knight",
+      "japaneseNameCandidate": "コマンド・ナイト",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/10375182.yaml"
     },
     {
       "sourceOrder": 182,
       "sourceName": "COMPULSORY EVACUATION DEVICE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Compulsory Evacuation Device",
+      "japaneseNameCandidate": "強制脱出装置",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/94192409.yaml"
     },
     {
       "sourceOrder": 183,
       "sourceName": "CONFISCATION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Confiscation",
+      "japaneseNameCandidate": "押収",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/17375316.yaml"
     },
     {
       "sourceOrder": 184,
       "sourceName": "CONSCRIPTION",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Conscription",
+      "japaneseNameCandidate": "徴兵令",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/31000575.yaml"
     },
     {
       "sourceOrder": 185,
       "sourceName": "CONTINUOUS DESTRUCTION PUNCH",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Continuous Destruction Punch",
+      "japaneseNameCandidate": "カウンターマシンガンパンチ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/68057622.yaml"
     },
     {
       "sourceOrder": 186,
       "sourceName": "CONTRACT WITH EXODIA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Contract with Exodia",
+      "japaneseNameCandidate": "エクゾディアとの契約",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/33244944.yaml"
     },
     {
       "sourceOrder": 187,
       "sourceName": "CONTRACT WITH THE ABYSS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Contract with the Abyss",
+      "japaneseNameCandidate": "奈落との契約",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/69035382.yaml"
     },
     {
       "sourceOrder": 188,
       "sourceName": "CONVULSION OF NATURE",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Convulsion of Nature",
+      "japaneseNameCandidate": "天変地異",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/62966332.yaml"
     },
     {
       "sourceOrder": 189,
       "sourceName": "COST DOWN",
       "entryType": "card",
       "japaneseOfficialName": "コストダウン",
-      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "japaneseNameStatus": "公式DB確認済み",
       "rulingResearchStatus": "要確認を含む見本用ドラフト",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cost Down",
+      "japaneseNameCandidate": "コストダウン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/23265313.yaml",
+      "officialNameSourceUrl": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5575&ope=2&request_locale=ja"
     },
     {
       "sourceOrder": 190,
       "sourceName": "CRASS CLOWN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Crass Clown",
+      "japaneseNameCandidate": "マーダーサーカス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/93889755.yaml"
     },
     {
       "sourceOrder": 191,
       "sourceName": "CREATURE SWAP",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Creature Swap",
+      "japaneseNameCandidate": "強制転移",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/31036355.yaml"
     },
     {
       "sourceOrder": 192,
       "sourceName": "CREEPING DOOM MANTA",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Creeping Doom Manta",
+      "japaneseNameCandidate": "忍び寄るデビルマンタ",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/52571838.yaml"
     },
     {
       "sourceOrder": 193,
       "sourceName": "CRIMSON SENTRY",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Crimson Sentry",
+      "japaneseNameCandidate": "紅蓮の女守護兵",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/28358902.yaml"
     },
     {
       "sourceOrder": 194,
       "sourceName": "CRIOSPHINX",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Criosphinx",
+      "japaneseNameCandidate": "クリオスフィンクス",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/18654201.yaml"
     },
     {
       "sourceOrder": 195,
       "sourceName": "CROSS COUNTER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cross Counter",
+      "japaneseNameCandidate": "クロスカウンター",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/37083210.yaml"
     },
     {
       "sourceOrder": 196,
       "sourceName": "CURSE OF AGING",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Curse of Aging",
+      "japaneseNameCandidate": "老化の呪い",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/41398771.yaml"
     },
     {
       "sourceOrder": 197,
       "sourceName": "CURSE OF ANUBIS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Curse of Anubis",
+      "japaneseNameCandidate": "アヌビスの呪い",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/66742250.yaml"
     },
     {
       "sourceOrder": 198,
       "sourceName": "CURSE OF DARKNESS",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Curse of Darkness",
+      "japaneseNameCandidate": "暗黒の呪縛",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/84970821.yaml"
     },
     {
       "sourceOrder": 199,
       "sourceName": "CURSE OF FIEND",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Curse of Fiend",
+      "japaneseNameCandidate": "邪悪な儀式",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/12470447.yaml"
     },
     {
       "sourceOrder": 200,
       "sourceName": "CURSE OF ROYAL",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Curse of Royal",
+      "japaneseNameCandidate": "王家の呪い",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/02926176.yaml"
     },
     {
       "sourceOrder": 201,
       "sourceName": "CURSED SEAL OF THE FORBIDDEN SPELL",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cursed Seal of the Forbidden Spell",
+      "japaneseNameCandidate": "封魔の呪印",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/58851034.yaml"
     },
     {
       "sourceOrder": 202,
       "sourceName": "CYBER ARCHFIEND",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cyber Archfiend",
+      "japaneseNameCandidate": "サイバーデーモン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/59907935.yaml"
     },
     {
       "sourceOrder": 203,
       "sourceName": "CYBER DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cyber Dragon",
+      "japaneseNameCandidate": "サイバー・ドラゴン",
+      "nameMappingNote": "二次データ名候補。公式DB未確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 204,
       "sourceName": "CYBER END DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cyber End Dragon",
+      "japaneseNameCandidate": "サイバー・エンド・ドラゴン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/01546123.yaml"
     },
     {
       "sourceOrder": 205,
       "sourceName": "CYBER JAR",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（公式DB未確認）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cyber Jar",
+      "japaneseNameCandidate": "サイバーポッド",
+      "nameMappingNote": "二次データ一致。公式DB未確認。",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi"
     },
     {
       "sourceOrder": 206,
       "sourceName": "CYBER RAIDER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cyber Raider",
+      "japaneseNameCandidate": "サイバー・レイダー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/39978267.yaml"
     },
     {
       "sourceOrder": 207,
       "sourceName": "CYBER TWIN DRAGON",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cyber Twin Dragon",
+      "japaneseNameCandidate": "サイバー・ツイン・ドラゴン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/74157028.yaml"
     },
     {
       "sourceOrder": 208,
       "sourceName": "CYBERNETIC MAGICIAN",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cybernetic Magician",
+      "japaneseNameCandidate": "サイバネティック・マジシャン",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/59023523.yaml"
     },
     {
       "sourceOrder": 209,
       "sourceName": "CYCLON LASER",
       "entryType": "card",
       "japaneseOfficialName": null,
-      "japaneseNameStatus": "未照合",
+      "japaneseNameStatus": "候補（英語名一致・公式DB未照合）",
       "rulingResearchStatus": "未着手",
-      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "englishName": "Cyclon Laser",
+      "japaneseNameCandidate": "サイクロンレーザー",
+      "nameCandidateSourceUrl": "https://github.com/DawnbrandBots/yaml-yugi/blob/master/data/cards/05494820.yaml"
+    }
+  ],
+  "nameMappingProgress": {
+    "individualCardCount": 208,
+    "candidateNamesMapped": 208,
+    "exactEnglishNameMatchesFromSecondaryDataset": 193,
+    "manualAliasOrSpecialMatches": 15,
+    "officialDatabaseVerifiedCount": 9,
+    "pendingOfficialDatabaseVerificationCount": 199,
+    "note": "All Japanese strings are candidates until linked to an individual official database record; group headings are excluded."
+  },
+  "aliasAndExceptionNotes": [
+    {
+      "sourceName": "7",
+      "note": "Short numeric heading was not accepted via text search; matched directly to official DB card 7 and recorded its reading."
+    },
+    {
+      "sourceName": "AFTER THE STRUGGLE (f.k.a. AFTER GENOCIDE)",
+      "note": "Official Japanese card name is ジェノサイド・ウォー; not a literal rendering of the English heading."
+    },
+    {
+      "sourceName": "B. SKULL DRAGON",
+      "note": "Mapped to the official database card Black Skull Dragon / ブラック・デーモンズ・ドラゴン."
+    },
+    {
+      "sourceName": "CEMETERY BOMB",
+      "note": "GoatFormat spells the heading Cemetery; official English DB spells it Cemetary Bomb, with Japanese name セメタリー・ボム."
+    },
+    {
+      "sourceName": "CLIFF THE TRAP REMOVER",
+      "note": "Official English name includes Dark Scorpion -; source heading omits the prefix."
+    },
+    {
+      "sourceName": "ARCHFIENDS",
+      "note": "A family/group heading, not an individual card entry."
     }
   ]
 }
