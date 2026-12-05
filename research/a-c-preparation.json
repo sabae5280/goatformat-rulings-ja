@@ -1,0 +1,1984 @@
+{
+  "schemaVersion": "0.1",
+  "workStatus": "research-draft",
+  "section": "A-C",
+  "snapshotDate": "2026-12-05",
+  "sourceCounts": {
+    "sourceHeadings": 209,
+    "individualCardHeadings": 208,
+    "groupHeadings": 1
+  },
+  "sources": {
+    "goatFormatRulings": {
+      "url": "https://www.goatformat.com/rulings1.html",
+      "note": "A-C individual card ruling entries. Preserve the source class under each card."
+    },
+    "goatFormatMethodology": {
+      "url": "https://www.goatformat.com/indivrulings.html",
+      "note": "GoatFormat states the rulings were drawn from 2005 Upper Deck Entertainment documents, curated by its Judge Corps, and that source classes are listed in descending precedential value."
+    },
+    "officialJapaneseCardDatabase": {
+      "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?request_locale=ja",
+      "note": "Primary reference for confirming official Japanese names; each card still needs an individual match."
+    },
+    "secondaryNameCrosscheck": {
+      "url": "https://github.com/DawnbrandBots/yaml-yugi",
+      "note": "Convenience cross-check only; not a substitute for the official Japanese card database."
+    }
+  },
+  "editorialRulesDraft": [
+    "English source headings are retained exactly for completeness checks.",
+    "Japanese text is a concise original paraphrase, not a verbatim translation of the source.",
+    "Keep source class and source link attached to each ruling.",
+    "Mark conflicting conclusions or uncertain card-name matches as 要確認.",
+    "Do not import data, images, contributor names, or production credits from the separate GB archive."
+  ],
+  "samplePages": [
+    {
+      "englishName": "4-Starred Ladybug of Doom",
+      "japaneseNameCandidate": "死の４つ星てんとう虫",
+      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "role": "短い裁定の見本",
+      "sourceType": "Netrep Rulings",
+      "summaryDraft": "リバース効果の解決時に、相手フィールド上でレベル４のモンスターを全て破壊する。",
+      "qaDraft": [
+        {
+          "question": "効果の発動後にレベルが変化したモンスターは、どの時点のレベルで判定しますか？",
+          "answer": "効果解決時のレベルで判定します。解決時にレベル４であれば破壊されます。"
+        }
+      ],
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "sourceLocator": "4-STARRED LADYBUG OF DOOM > Netrep Rulings",
+      "status": "文章・公式名ともに見本用ドラフト"
+    },
+    {
+      "englishName": "Change of Heart",
+      "japaneseNameCandidate": "心変わり",
+      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "role": "Q&Aが多いカードの見本",
+      "sourceType": "Individual Card FAQs / Netrep Rulings / Netrep Q&As",
+      "summaryDraft": "対象モンスターのコントロールをエンドフェイズまで得ます。エンドフェイズに相手フィールドへ戻し、戻す際の表示形式は自分が最後にコントロールしていた時点のものを引き継ぎます。奪ったモンスターはアドバンス召喚のためのリリースや、他のカードの効果に使用できます。",
+      "qaDraft": [
+        {
+          "question": "発動にチェーンして対象が《月の書》で裏側表示になった場合、コントロールを得られますか？",
+          "answer": "得られます。裏側表示のままコントロールが移り、エンドフェイズに相手へ戻ります。"
+        },
+        {
+          "question": "コントロールを得る側のモンスターゾーンに空きがない場合、発動できますか？",
+          "answer": "発動時点で空きがなければ発動できません。チェーン処理中に空きがなくなり、解決時にモンスターを置けない場合は、そのモンスターは破壊されます。"
+        },
+        {
+          "question": "この効果で得たモンスターをアドバンス召喚のリリースにできますか？",
+          "answer": "できます。モンスターをリリースする効果にも使用できます。"
+        },
+        {
+          "question": "先に別のカードでコントロールを得ていたモンスターを《心変わり》で得た場合、エンドフェイズには誰のフィールドへ戻りますか？",
+          "answer": "個別Q&Aの例では、《心変わり》を使う直前のコントローラーのフィールドへ戻ります。カードの持ち主とは限りません。"
+        }
+      ],
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "sourceLocator": "CHANGE OF HEART > Individual Card FAQs / Netrep Rulings / Netrep Q&As",
+      "status": "文章・公式名ともに見本用ドラフト"
+    },
+    {
+      "englishName": "Cost Down",
+      "japaneseNameCandidate": "コストダウン",
+      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "role": "当時の処理・資料差を含む見本",
+      "sourceType": "Individual Card FAQs / Netrep Rulings / Netrep Q&As",
+      "summaryDraft": "手札のモンスターのレベルを２つ下げる処理は、そのモンスターを召喚した後もエンドフェイズまで適用されます。資料には儀式召喚時のレベル合計の扱いについて記載の揺れがあるため、結論を一本化せず、根拠の階層と食い違いを併記する案です。",
+      "qaDraft": [
+        {
+          "question": "《コストダウン》の処理後に儀式召喚する場合、必要なレベル合計はどうなりますか？",
+          "answer": "現時点では要確認です。GoatFormat掲載のIndividual Card FAQsは必要な合計を減らさないと説明する一方、Netrepの記述・Q&Aには、手札のモンスターのレベルを下げて合計に用いるよう読める説明があります。出典の優先順位を踏まえて当時資料を追加確認するまで、確定回答として掲載しません。"
+        }
+      ],
+      "sourceUrl": "https://www.goatformat.com/rulings1.html",
+      "sourceLocator": "COST DOWN > Individual Card FAQs / Netrep Rulings / Netrep Q&As",
+      "status": "要確認を含む見本用ドラフト"
+    }
+  ],
+  "entries": [
+    {
+      "sourceOrder": 1,
+      "sourceName": "3-HUMP LACOODA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 2,
+      "sourceName": "4-STARRED LADYBUG OF DOOM",
+      "entryType": "card",
+      "japaneseOfficialName": "死の４つ星てんとう虫",
+      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "rulingResearchStatus": "文章・公式名ともに見本用ドラフト",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 3,
+      "sourceName": "7",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 4,
+      "sourceName": "7 COMPLETED",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 5,
+      "sourceName": "8-CLAWS SCORPION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 6,
+      "sourceName": "A CAT OF ILL OMEN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 7,
+      "sourceName": "A DEAL WITH DARK RULER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 8,
+      "sourceName": "A FEATHER OF THE PHOENIX",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 9,
+      "sourceName": "A FEINT PLAN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 10,
+      "sourceName": "A HERO EMERGES",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 11,
+      "sourceName": "A LEGENDARY OCEAN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 12,
+      "sourceName": "A MAN WITH WDJAT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 13,
+      "sourceName": "A RIVAL APPEARS!",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 14,
+      "sourceName": "A WINGBEAT OF GIANT DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 15,
+      "sourceName": "ABARE USHIONI",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 16,
+      "sourceName": "ABSOLUTE END",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 17,
+      "sourceName": "ABSORBING KID FROM THE SKY",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 18,
+      "sourceName": "ABYSSAL DESIGNATOR",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 19,
+      "sourceName": "ACID TRAP HOLE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 20,
+      "sourceName": "ADHESION TRAP HOLE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 21,
+      "sourceName": "AFTER THE STRUGGLE (f.k.a. AFTER GENOCIDE)",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 22,
+      "sourceName": "AGIDO",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 23,
+      "sourceName": "AIRKNIGHT PARSHATH",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 24,
+      "sourceName": "ALTAR FOR TRIBUTE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 25,
+      "sourceName": "AMAZONESS ARCHERS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 26,
+      "sourceName": "AMAZONESS BLOWPIPER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 27,
+      "sourceName": "AMAZONESS CHAIN MASTER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 28,
+      "sourceName": "AMAZONESS FIGHTER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 29,
+      "sourceName": "AMAZONESS PALADIN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 30,
+      "sourceName": "AMAZONESS SPELLCASTER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 31,
+      "sourceName": "AMAZONESS SWORDS WOMAN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 32,
+      "sourceName": "AMAZONESS TIGER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 33,
+      "sourceName": "AMEBA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 34,
+      "sourceName": "AMPHIBIOUS BUGROTH MK-3",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 35,
+      "sourceName": "AMPLIFIER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 36,
+      "sourceName": "AN OWL OF LUCK",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 37,
+      "sourceName": "ANCIENT GEAR BEAST",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 38,
+      "sourceName": "ANCIENT GEAR GOLEM",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 39,
+      "sourceName": "ANCIENT TELESCOPE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 40,
+      "sourceName": "ANDRO SPHINX",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 41,
+      "sourceName": "ANTE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 42,
+      "sourceName": "ANTI-AIRCRAFT FLOWER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 43,
+      "sourceName": "ANTI-SPELL",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 44,
+      "sourceName": "ANTI-SPELL FRAGRANCE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 45,
+      "sourceName": "APPRENTICE MAGICIAN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 46,
+      "sourceName": "APPROPRIATE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 47,
+      "sourceName": "AQUA SPIRIT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 48,
+      "sourceName": "ARCANE ARCHER OF THE FOREST",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 49,
+      "sourceName": "ARCHFIEND OF GILFER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 50,
+      "sourceName": "ARCHFIENDS",
+      "entryType": "group",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 51,
+      "sourceName": "ARCHFIEND'S OATH",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 52,
+      "sourceName": "ARCHFIEND'S ROAR",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 53,
+      "sourceName": "ARCHLORD ZERATO",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 54,
+      "sourceName": "ARMED DRAGON LV5",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 55,
+      "sourceName": "ARMED DRAGON LV7",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 56,
+      "sourceName": "ARMED NINJA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 57,
+      "sourceName": "ARMED SAMURAI - BEN KEI",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 58,
+      "sourceName": "ARMOR EXE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 59,
+      "sourceName": "ARMORED GLASS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 60,
+      "sourceName": "ARRAY OF REVEALING LIGHT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 61,
+      "sourceName": "ARSENAL BUG",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 62,
+      "sourceName": "ARSENAL ROBBER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 63,
+      "sourceName": "ARSENAL SUMMONER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 64,
+      "sourceName": "ASSAULT ON GHQ",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 65,
+      "sourceName": "ASTRAL BARRIER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 66,
+      "sourceName": "ASURA PRIEST",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 67,
+      "sourceName": "ASWAN APPARITION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 68,
+      "sourceName": "A-TEAM: TRAP DISPOSAL UNIT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 69,
+      "sourceName": "ATTACK AND RECEIVE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 70,
+      "sourceName": "ATOMIC FIREFLY",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 71,
+      "sourceName": "AUSSA THE EARTH CHARMER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 72,
+      "sourceName": "AUTONOMOUS ACTION UNIT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 73,
+      "sourceName": "AVATAR OF THE POT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 74,
+      "sourceName": "AXE OF DESPAIR",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 75,
+      "sourceName": "B.E.S. CRYSTAL CORE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 76,
+      "sourceName": "B. SKULL DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 77,
+      "sourceName": "BACKFIRE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 78,
+      "sourceName": "BACKUP SOLDIER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 79,
+      "sourceName": "BAD REACTION TO SIMOCHI",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 80,
+      "sourceName": "BAIT DOLL",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 81,
+      "sourceName": "BALLISTA OF RAMPART SMASHING",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 82,
+      "sourceName": "BALLOON LIZARD",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 83,
+      "sourceName": "BANISHER OF THE LIGHT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 84,
+      "sourceName": "BANNER OF COURAGE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 85,
+      "sourceName": "BARK OF DARK RULER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 86,
+      "sourceName": "BARREL BEHIND THE DOOR",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 87,
+      "sourceName": "BARREL DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 88,
+      "sourceName": "BATTERYMAN C",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 89,
+      "sourceName": "BATTLE-SCARRED",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 90,
+      "sourceName": "BAZOO THE SOUL-EATER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 91,
+      "sourceName": "BEAST FANGS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 92,
+      "sourceName": "BEAST SOUL SWAP",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 93,
+      "sourceName": "BECKONING LIGHT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 94,
+      "sourceName": "BEGONE, KNAVE!",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 95,
+      "sourceName": "BEHEMOTH THE KING OF ALL ANIMALS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 96,
+      "sourceName": "BERSERK DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 97,
+      "sourceName": "BERSERK GORILLA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 98,
+      "sourceName": "BIG BANG SHOT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 99,
+      "sourceName": "BIG BURN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 100,
+      "sourceName": "BIG EYE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 101,
+      "sourceName": "BIG SHIELD GARDNA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 102,
+      "sourceName": "BIG WAVE SMALL WAVE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 103,
+      "sourceName": "BIG-TUSKED MAMMOTH",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 104,
+      "sourceName": "BIRDFACE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 105,
+      "sourceName": "BITE SHOES",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 106,
+      "sourceName": "BLACK LUSTER SOLDIER - ENVOY OF THE BEGINNING",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 107,
+      "sourceName": "BLACK PENDANT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 108,
+      "sourceName": "BLACK TYRANNO",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 109,
+      "sourceName": "BLADE KNIGHT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 110,
+      "sourceName": "BLAST HELD BY A TRIBUTE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 111,
+      "sourceName": "BLAST JUGGLER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 112,
+      "sourceName": "BLAST MAGICIAN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 113,
+      "sourceName": "BLAST WITH CHAIN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 114,
+      "sourceName": "BLASTING THE RUINS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 115,
+      "sourceName": "BLIND DESTRUCTION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 116,
+      "sourceName": "BLINDLY LOYAL GOBLIN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 117,
+      "sourceName": "BLOWBACK DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 118,
+      "sourceName": "BLUE-EYES TOON DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 119,
+      "sourceName": "BOAR SOLDIER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 120,
+      "sourceName": "BOOK OF LIFE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 121,
+      "sourceName": "BOOK OF MOON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 122,
+      "sourceName": "BOOK OF SECRET ARTS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 123,
+      "sourceName": "BOOK OF TAIYOU",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 124,
+      "sourceName": "BOTTOMLESS SHIFTING SAND",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 125,
+      "sourceName": "BOTTOMLESS TRAP HOLE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 126,
+      "sourceName": "BOWGANIAN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 127,
+      "sourceName": "BRAIN CONTROL",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 128,
+      "sourceName": "BRAIN JACKER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 129,
+      "sourceName": "BREAKER THE MAGICAL WARRIOR",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 130,
+      "sourceName": "BUBBLE CRASH",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 131,
+      "sourceName": "BUBBLE SHUFFLE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 132,
+      "sourceName": "BURNING ALGAE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 133,
+      "sourceName": "BURNING BEAST",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 134,
+      "sourceName": "BURNING LAND",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 135,
+      "sourceName": "BURST BREATH",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 136,
+      "sourceName": "BURST STREAM OF DESTRUCTION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 137,
+      "sourceName": "BUSTER BLADER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 138,
+      "sourceName": "BUSTER RANCHER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 139,
+      "sourceName": "BUTTERFLY DAGGER - ELMA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 140,
+      "sourceName": "BYSER SHOCK",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 141,
+      "sourceName": "CALL OF THE HAUNTED",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 142,
+      "sourceName": "CALL OF THE MUMMY",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 143,
+      "sourceName": "CANNON SOLDIER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 144,
+      "sourceName": "CARD DESTRUCTION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 145,
+      "sourceName": "CARD OF SAFE RETURN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 146,
+      "sourceName": "CARD OF SANCTITY",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 147,
+      "sourceName": "CARD SHUFFLE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 148,
+      "sourceName": "CASTLE OF DARK ILLUSIONS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 149,
+      "sourceName": "CASTLE WALLS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 150,
+      "sourceName": "CAT'S EAR TRIBE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 151,
+      "sourceName": "CATAPULT TURTLE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 152,
+      "sourceName": "CATNIPPED KITTY",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 153,
+      "sourceName": "CAVE DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 154,
+      "sourceName": "CEASEFIRE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 155,
+      "sourceName": "CEMETERY BOMB",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 156,
+      "sourceName": "CENTRIFUGAL FIELD",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 157,
+      "sourceName": "CESTUS OF DAGLA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 158,
+      "sourceName": "CHAIN DESTRUCTION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 159,
+      "sourceName": "CHAIN DISAPPEARANCE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 160,
+      "sourceName": "CHAIN ENERGY",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 161,
+      "sourceName": "CHANGE OF HEART",
+      "entryType": "card",
+      "japaneseOfficialName": "心変わり",
+      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "rulingResearchStatus": "文章・公式名ともに見本用ドラフト",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 162,
+      "sourceName": "CHAOS COMMAND MAGICIAN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 163,
+      "sourceName": "CHAOS EMPEROR DRAGON - ENVOY OF THE END",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 164,
+      "sourceName": "CHAOS NECROMANCER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 165,
+      "sourceName": "CHAOS SORCERER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 166,
+      "sourceName": "CHAOSRIDER GUSTAPH",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 167,
+      "sourceName": "CHARM OF SHABTI",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 168,
+      "sourceName": "CHECKMATE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 169,
+      "sourceName": "CHIRON THE MAGE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 170,
+      "sourceName": "CHOPMAN THE DESPERATE OUTLAW",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 171,
+      "sourceName": "CHOSEN ONE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 172,
+      "sourceName": "CLIFF THE TRAP REMOVER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 173,
+      "sourceName": "COACH GOBLIN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 174,
+      "sourceName": "COBRA JAR",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 175,
+      "sourceName": "COCKROACH KNIGHT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 176,
+      "sourceName": "COCOON OF EVOLUTION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 177,
+      "sourceName": "COFFIN SELLER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 178,
+      "sourceName": "COLD WAVE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 179,
+      "sourceName": "COLLECTED POWER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 180,
+      "sourceName": "COMBINATION ATTACK",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 181,
+      "sourceName": "COMMAND KNIGHT",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 182,
+      "sourceName": "COMPULSORY EVACUATION DEVICE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 183,
+      "sourceName": "CONFISCATION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 184,
+      "sourceName": "CONSCRIPTION",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 185,
+      "sourceName": "CONTINUOUS DESTRUCTION PUNCH",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 186,
+      "sourceName": "CONTRACT WITH EXODIA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 187,
+      "sourceName": "CONTRACT WITH THE ABYSS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 188,
+      "sourceName": "CONVULSION OF NATURE",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 189,
+      "sourceName": "COST DOWN",
+      "entryType": "card",
+      "japaneseOfficialName": "コストダウン",
+      "japaneseNameStatus": "公式DBで最終照合待ち",
+      "rulingResearchStatus": "要確認を含む見本用ドラフト",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 190,
+      "sourceName": "CRASS CLOWN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 191,
+      "sourceName": "CREATURE SWAP",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 192,
+      "sourceName": "CREEPING DOOM MANTA",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 193,
+      "sourceName": "CRIMSON SENTRY",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 194,
+      "sourceName": "CRIOSPHINX",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 195,
+      "sourceName": "CROSS COUNTER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 196,
+      "sourceName": "CURSE OF AGING",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 197,
+      "sourceName": "CURSE OF ANUBIS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 198,
+      "sourceName": "CURSE OF DARKNESS",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 199,
+      "sourceName": "CURSE OF FIEND",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 200,
+      "sourceName": "CURSE OF ROYAL",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 201,
+      "sourceName": "CURSED SEAL OF THE FORBIDDEN SPELL",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 202,
+      "sourceName": "CYBER ARCHFIEND",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 203,
+      "sourceName": "CYBER DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 204,
+      "sourceName": "CYBER END DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 205,
+      "sourceName": "CYBER JAR",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 206,
+      "sourceName": "CYBER RAIDER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 207,
+      "sourceName": "CYBER TWIN DRAGON",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 208,
+      "sourceName": "CYBERNETIC MAGICIAN",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    },
+    {
+      "sourceOrder": 209,
+      "sourceName": "CYCLON LASER",
+      "entryType": "card",
+      "japaneseOfficialName": null,
+      "japaneseNameStatus": "未照合",
+      "rulingResearchStatus": "未着手",
+      "sourceUrl": "https://www.goatformat.com/rulings1.html"
+    }
+  ]
+}
