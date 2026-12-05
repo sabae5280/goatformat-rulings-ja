@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="ゴートフォーマットの個別カード裁定を、日本語と英語のカード名から検索できる試作サイトです。">
+  <title>ゴートフォーマット裁定 | 試作</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0c0e;
+      --surface: #121417;
+      --surface-raised: #181b1f;
+      --line: #292e33;
+      --text: #f1f3f4;
+      --muted: #9ba4aa;
+      --soft: #c4cbd0;
+      --accent: #9ad6d2;
+      --accent-strong: #c4f2e9;
+      --amber: #e4c58a;
+      --radius: 12px;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      background: var(--bg);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-width: 320px;
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 50% -240px, rgba(97, 153, 153, .13), transparent 620px),
+        var(--bg);
+      line-height: 1.65;
+    }
+
+    button, input { font: inherit; }
+
+    button:focus-visible, input:focus-visible, a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    a { color: var(--accent); }
+
+    .topbar {
+      width: min(100% - 36px, 1040px);
+      min-height: 76px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255,255,255,.07);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 10px;
+      letter-spacing: .14em;
+      line-height: 1.25;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 35px;
+      height: 35px;
+      place-items: center;
+      border: 1px solid rgba(154,214,210,.55);
+      border-radius: 9px;
+      color: var(--accent-strong);
+      font-family: Georgia, serif;
+      font-size: 20px;
+      letter-spacing: 0;
+    }
+
+    .brand strong {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 600;
+    }
+
+    .draft-label {
+      padding: 5px 10px;
+      border: 1px solid #45413a;
+      border-radius: 999px;
+      color: var(--amber);
+      font-size: 11px;
+      letter-spacing: .04em;
+    }
+
+    main {
+      width: min(100% - 36px, 840px);
+      min-height: calc(100vh - 150px);
+      margin: 0 auto;
+      padding: 38px 0 72px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(26px, 6vw, 54px);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background:
+        linear-gradient(120deg, rgba(154,214,210,.055), transparent 54%),
+        linear-gradient(180deg, #15191b, #111315);
+    }
+
+    .hero::after {
+      position: absolute;
+      top: -70px;
+      right: -80px;
+      width: 240px;
+      height: 240px;
+      border: 1px solid rgba(154,214,210,.12);
+      border-radius: 50%;
+      box-shadow: 0 0 0 22px rgba(154,214,210,.025), 0 0 0 48px rgba(154,214,210,.02);
+      content: "";
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+
+    .hero h1 {
+      position: relative;
+      z-index: 1;
+      max-width: 620px;
+      margin-bottom: 14px;
+      font-size: clamp(30px, 6vw, 48px);
+      font-weight: 650;
+      letter-spacing: .025em;
+      line-height: 1.3;
+    }
+
+    .hero h1 span { color: var(--accent-strong); }
+
+    .hero-copy {
+      max-width: 510px;
+      margin-bottom: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--soft);
+      font-size: 12px;
+    }
+
+    .stat-number {
+      color: var(--accent-strong);
+      font-size: 21px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+    }
+
+    .stat-divider {
+      width: 1px;
+      height: 28px;
+      background: var(--line);
+    }
+
+    .catalog { padding-top: 42px; }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: .03em;
+    }
+
+    .result-count {
+      color: var(--muted);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding: 0 15px;
+      border: 1px solid #353b40;
+      border-radius: 11px;
+      background: var(--surface);
+      transition: border-color .18s ease, box-shadow .18s ease;
+    }
+
+    .search-wrap:focus-within {
+      border-color: rgba(154,214,210,.72);
+      box-shadow: 0 0 0 3px rgba(154,214,210,.08);
+    }
+
+    .search-icon {
+      width: 18px;
+      height: 18px;
+      color: var(--muted);
+      flex: 0 0 auto;
+    }
+
+    .search-wrap input {
+      width: 100%;
+      min-height: 54px;
+      border: 0;
+      outline: 0;
+      color: var(--text);
+      background: transparent;
+      font-size: 14px;
+    }
+
+    .search-wrap input::placeholder { color: #788188; }
+
+    .filter-row {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding: 2px 1px 12px;
+      scrollbar-width: none;
+    }
+
+    .filter-row::-webkit-scrollbar { display: none; }
+
+    .filter-button {
+      flex: 0 0 auto;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      background: transparent;
+      cursor: pointer;
+      font-size: 11px;
+      transition: color .16s ease, border-color .16s ease, background .16s ease;
+    }
+
+    .filter-button[aria-pressed="true"] {
+      border-color: rgba(154,214,210,.55);
+      color: var(--accent-strong);
+      background: rgba(154,214,210,.09);
+    }
+
+    .results {
+      display: grid;
+      gap: 9px;
+    }
+
+    .result-card {
+      width: 100%;
+      padding: 16px 18px 17px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: inherit;
+      background: linear-gradient(135deg, rgba(255,255,255,.018), transparent), var(--surface);
+      text-align: left;
+      cursor: pointer;
+      transition: border-color .16s ease, background .16s ease, transform .16s ease;
+    }
+
+    .result-card:hover {
+      transform: translateY(-1px);
+      border-color: #465753;
+      background-color: var(--surface-raised);
+    }
+
+    .result-topline, .result-bottomline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .section-tag, .kind-tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 22px;
+      padding: 2px 8px;
+      border: 1px solid rgba(154,214,210,.22);
+      border-radius: 5px;
+      color: var(--accent);
+      background: rgba(154,214,210,.045);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+
+    .entry-count {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .result-card h3 {
+      margin: 11px 0 0;
+      font-size: 17px;
+      font-weight: 650;
+    }
+
+    .english-name {
+      margin: 2px 0 9px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .result-excerpt {
+      margin: 0;
+      color: var(--soft);
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    .open-mark {
+      color: var(--accent);
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .empty-state {
+      padding: 28px 18px;
+      border: 1px dashed #353b40;
+      border-radius: var(--radius);
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .source-note {
+      margin-top: 24px;
+      padding: 15px 17px;
+      border-left: 2px solid #546f6c;
+      color: var(--muted);
+      background: rgba(255,255,255,.025);
+      font-size: 11px;
+    }
+
+    .source-note a { color: var(--soft); }
+
+    .detail-shell { max-width: 760px; margin: 0 auto; }
+
+    .back-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 24px;
+      padding: 7px 0;
+      border: 0;
+      color: var(--muted);
+      background: transparent;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .back-button:hover { color: var(--accent-strong); }
+
+    .detail-hero {
+      padding: 0 0 26px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .detail-hero h1 {
+      margin: 10px 0 3px;
+      font-size: clamp(27px, 5vw, 38px);
+      line-height: 1.35;
+    }
+
+    .detail-english {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .detail-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      margin-top: 17px;
+    }
+
+    .official-link {
+      color: var(--soft);
+      font-size: 11px;
+      text-decoration-color: #636b70;
+      text-underline-offset: 3px;
+    }
+
+    .summary-box {
+      margin: 22px 0 32px;
+      padding: 18px 20px;
+      border: 1px solid #344442;
+      border-radius: var(--radius);
+      background: linear-gradient(120deg, rgba(154,214,210,.07), transparent), #111516;
+    }
+
+    .summary-label {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .12em;
+    }
+
+    .summary-box p:last-child { margin: 0; font-size: 14px; }
+
+    .rulings-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 13px;
+    }
+
+    .rulings-heading h2 {
+      margin: 0;
+      font-size: 19px;
+    }
+
+    .rulings-heading span {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .ruling-list { display: grid; gap: 10px; }
+
+    .ruling-item {
+      scroll-margin-top: 24px;
+      padding: 17px 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .ruling-item:target {
+      border-color: #729d98;
+      box-shadow: 0 0 0 3px rgba(154,214,210,.08);
+    }
+
+    .ruling-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .kind-tag.qa { border-color: #504a3d; color: var(--amber); background: rgba(228,197,138,.05); }
+    .kind-tag.history { border-color: #53423d; color: #e9b39b; background: rgba(205,132,103,.06); }
+
+    .copy-ruling {
+      padding: 4px 0 4px 8px;
+      border: 0;
+      color: var(--muted);
+      background: transparent;
+      cursor: pointer;
+      font-size: 11px;
+    }
+
+    .copy-ruling:hover { color: var(--accent-strong); }
+
+    .question-block {
+      margin: 0 0 11px;
+      padding: 0 0 11px;
+      border-bottom: 1px solid rgba(255,255,255,.07);
+    }
+
+    .question-label {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--amber);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+
+    .question-text {
+      margin: 0;
+      color: var(--soft);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .answer-label {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--accent);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+
+    .answer-text {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .ruling-source {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px 9px;
+      margin-top: 13px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .ruling-source a { color: var(--soft); text-underline-offset: 3px; }
+    .source-type { color: var(--accent); }
+    .source-date { color: #aeb6ba; font-variant-numeric: tabular-nums; }
+
+    .historical-note {
+      margin-top: 24px;
+      padding: 17px 18px;
+      border: 1px solid #51443b;
+      border-radius: var(--radius);
+      background: rgba(228,197,138,.045);
+    }
+
+    .historical-note h2 {
+      margin: 0 0 7px;
+      color: var(--amber);
+      font-size: 13px;
+    }
+
+    .historical-note p {
+      margin: 0 0 10px;
+      color: var(--soft);
+      font-size: 12px;
+    }
+
+    .historical-note a {
+      font-size: 11px;
+      text-underline-offset: 3px;
+    }
+
+    .detail-sources {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .detail-sources a { color: var(--soft); text-underline-offset: 3px; }
+
+    .detail-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .action-button {
+      padding: 9px 13px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--soft);
+      background: var(--surface);
+      cursor: pointer;
+      font-size: 11px;
+    }
+
+    .action-button:hover { border-color: #526460; color: var(--accent-strong); }
+
+    footer {
+      width: min(100% - 36px, 1040px);
+      margin: 0 auto;
+      padding: 19px 0 26px;
+      border-top: 1px solid rgba(255,255,255,.07);
+      color: #778087;
+      font-size: 10px;
+      text-align: center;
+    }
+
+    .toast {
+      position: fixed;
+      z-index: 5;
+      right: 18px;
+      bottom: 18px;
+      max-width: calc(100% - 36px);
+      padding: 10px 14px;
+      border: 1px solid #526460;
+      border-radius: 9px;
+      color: var(--text);
+      background: #1b2323;
+      box-shadow: 0 12px 32px rgba(0,0,0,.35);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity .18s ease, transform .18s ease;
+      font-size: 12px;
+    }
+
+    .toast.visible { opacity: 1; transform: translateY(0); }
+
+    @media (min-width: 700px) {
+      .results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .result-card { min-height: 176px; }
+      .result-card:first-child { grid-column: 1 / -1; min-height: auto; }
+      .result-card:first-child .result-excerpt { max-width: 620px; }
+    }
+
+    @media (max-width: 520px) {
+      .topbar { min-height: 66px; }
+      main { padding-top: 22px; }
+      .hero { padding: 27px 22px; }
+      .hero::after { top: -100px; right: -115px; transform: scale(.8); }
+      .catalog { padding-top: 32px; }
+      .result-card { padding: 15px; }
+      .ruling-item { padding: 15px; }
+      .summary-box { padding: 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="カード一覧へ">
+      <span class="brand-mark" aria-hidden="true">G</span>
+      <span>GOAT FORMAT<strong>INDIVIDUAL RULINGS</strong></span>
+    </a>
+    <span class="draft-label">試作版</span>
+  </header>
+
+  <main id="main"></main>
+
+  <footer>
+    収録元はGoatFormat.comのIndividual Card Rulingsです。日本語文は各資料の要旨を整理した試作です。
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const goatSources = {
+      ac: "https://www.goatformat.com/rulings1.html",
+      lo: "https://www.goatformat.com/rulings5.html",
+      uz: "https://www.goatformat.com/rulings8.html",
+      rulings: "https://www.goatformat.com/indivrulings.html",
+      rules: "https://www.goatformat.com/rules.html"
+    };
+
+    const cards = [
+      {
+        id: "4-starred-ladybug-of-doom",
+        ja: "死の４つ星てんとう虫",
+        en: "4-Starred Ladybug of Doom",
+        section: "A–C",
+        summary: "効果解決時にレベル4である相手モンスターを破壊する。",
+        officialUrl: "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5139&ope=2&request_locale=ja",
+        sourcePage: goatSources.ac,
+        rulings: [
+          {
+            id: "resolution-level",
+            kind: "裁定",
+            question: "",
+            answer: "破壊するモンスターのレベルは、この効果の解決時点で確認する。",
+            sourceType: "Netrep Rulings",
+            sourceDate: "",
+            sourceUrl: goatSources.ac
+          }
+        ]
+      },
+      {
+        id: "makyura-the-destructor",
+        ja: "処刑人－マキュラ",
+        en: "Makyura the Destructor",
+        section: "L–O",
+        summary: "ゴート期の掲載では、墓地へ送られたターンに持ち主が手札から罠カードを発動できる扱いとして説明されている。",
+        officialUrl: "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5285&ope=2&request_locale=ja",
+        sourcePage: goatSources.lo,
+        rulings: [
+          {
+            id: "historical-hand-traps",
+            kind: "当時の裁定",
+            question: "",
+            answer: "カードが墓地へ送られたターン、持ち主は手札から罠カードを発動できると掲載されている。",
+            sourceType: "Card Errata",
+            sourceDate: "",
+            sourceUrl: goatSources.lo
+          },
+          {
+            id: "historical-effect-type",
+            kind: "当時のFAQ",
+            question: "",
+            answer: "当時のIndividual Card FAQsでは、この扱いを「永続効果」と説明している。",
+            sourceType: "Individual Card FAQs",
+            sourceDate: "",
+            sourceUrl: goatSources.lo
+          },
+          {
+            id: "raigeki-break-cost",
+            kind: "Q&A",
+            question: "《サンダー・ブレイク》の発動コストとして《処刑人－マキュラ》を捨て、その《サンダー・ブレイク》を手札から発動できる？",
+            answer: "できない。掲載FAQは、このコストで墓地へ送った場合に《サンダー・ブレイク》を手札から発動できないとしている。",
+            sourceType: "Individual Card FAQs",
+            sourceDate: "",
+            sourceUrl: goatSources.lo
+          }
+        ],
+        historicalNote: {
+          text: "現行OCGの公式テキストでは、モンスターゾーンから墓地へ送られた場合に発動できる効果として記載され、1ターンに1度の制限がある。ここではゴート期の掲載内容と区別して参考情報として示す。",
+          url: "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=5285&ope=2&request_locale=ja"
+        }
+      },
+      {
+        id: "ultimate-offering",
+        ja: "血の代償",
+        en: "Ultimate Offering",
+        section: "U–Z",
+        summary: "カード自体を表側にするタイミングと、追加の通常召喚を行う効果を使えるタイミングが区別されている。",
+        officialUrl: "https://www.db.yugioh-card.com/yugiohdb/card_search.action?cid=4851&ope=2&request_locale=ja",
+        sourcePage: goatSources.uz,
+        rulings: [
+          {
+            id: "activation-timing",
+            kind: "裁定",
+            question: "",
+            answer: "カード自体は自分・相手いずれのターンでも、どのフェイズでも表側にできる。追加の通常召喚を行う効果を使えるのは、自分のメインフェイズ1・2、または相手のバトルフェイズ。",
+            sourceType: "Netrep Rulings",
+            sourceDate: "",
+            sourceUrl: goatSources.uz
+          },
+          {
+            id: "summon-negation",
+            kind: "裁定",
+            question: "",
+            answer: "この効果で行う召喚を無効にできるのは、その召喚がチェーンの最初の処理として行われた場合に限る。",
+            sourceType: "Netrep Rulings",
+            sourceDate: "",
+            sourceUrl: goatSources.uz
+          },
+          {
+            id: "tribute-after-summon",
+            kind: "裁定",
+            question: "",
+            answer: "この効果で召喚・セットするモンスターは、フィールドに出る前に別のリリースに用いることはできない。",
+            sourceType: "Netrep Rulings",
+            sourceDate: "",
+            sourceUrl: goatSources.uz
+          },
+          {
+            id: "battle-replay",
+            kind: "Q&A",
+            question: "攻撃宣言後、攻撃対象のモンスターをリリースして別のモンスターを通常召喚した。攻撃はどうなる？",
+            answer: "攻撃対象がフィールドからいなくなるためリプレイが発生する。新たに出たモンスターへ攻撃するかどうかは選べる。",
+            sourceType: "Netrep Q&As",
+            sourceDate: "2003-12-08",
+            sourceUrl: goatSources.uz
+          },
+          {
+            id: "controller-only",
+            kind: "Q&A",
+            question: "相手がコントロールしている《血の代償》の効果を、自分が使える？",
+            answer: "使えるのは《血の代償》のコントローラー。",
+            sourceType: "Netrep Q&As",
+            sourceDate: "2004-02-13",
+            sourceUrl: goatSources.uz
+          },
+          {
+            id: "chain-to-self",
+            kind: "Q&A",
+            question: "《血の代償》の効果に、別の《血の代償》をチェーンできる？",
+            answer: "できる。",
+            sourceType: "Netrep Q&As",
+            sourceDate: "2004-02-23",
+            sourceUrl: goatSources.uz
+          },
+          {
+            id: "magical-hats-tribute",
+            kind: "Q&A",
+            question: "《マジカル・ハット》でモンスター扱いになった魔法・罠カードを、《血の代償》によるアドバンス召喚のリリースにできる？",
+            answer: "できる。《マジカル・ハット》の処理後、選ばれたカードがバトルフェイズ中にモンスター扱いで存在している間に行う。",
+            sourceType: "Netrep Q&As",
+            sourceDate: "2004-02-02",
+            sourceUrl: goatSources.uz
+          },
+          {
+            id: "sonic-bird-effect",
+            kind: "Q&A",
+            question: "相手のバトルフェイズ中、《血の代償》で《ソニックバード》を通常召喚した場合、その効果は発動する？",
+            answer: "発動する。《血の代償》による召喚も通常召喚として扱われる。セットした場合は発動しない。",
+            sourceType: "Netrep Q&As",
+            sourceDate: "2004-01-25",
+            sourceUrl: goatSources.uz
+          }
+        ]
+      }
+    ];
+
+    const main = document.getElementById("main");
+    const toast = document.getElementById("toast");
+    let query = "";
+    let activeSection = "すべて";
+    let toastTimer;
+
+    function escapeHTML(value) {
+      return String(value).replace(/[&<>"']/g, function(character) {
+        return {
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          "\"": "&quot;",
+          "'": "&#39;"
+        }[character];
+      });
+    }
+
+    function currentCard() {
+      const id = new URLSearchParams(location.search).get("card");
+      return cards.find(function(card) { return card.id === id; });
+    }
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function() { toast.classList.remove("visible"); }, 2100);
+    }
+
+    async function copyText(value) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(value);
+        } else {
+          const input = document.createElement("textarea");
+          input.value = value;
+          input.setAttribute("readonly", "");
+          input.style.position = "fixed";
+          input.style.opacity = "0";
+          document.body.appendChild(input);
+          input.select();
+          const copied = document.execCommand("copy");
+          input.remove();
+          if (!copied) throw new Error("copy unavailable");
+        }
+        showToast("共有リンクをコピーしました");
+      } catch (error) {
+        showToast("共有リンクをコピーできませんでした");
+      }
+    }
+
+    function cardShareUrl(card) {
+      const url = new URL(location.href);
+      url.search = "";
+      url.searchParams.set("card", card.id);
+      url.hash = "";
+      return url.toString();
+    }
+
+    function rulingShareUrl(card, ruling) {
+      const url = new URL(cardShareUrl(card));
+      url.hash = ruling.id;
+      return url.toString();
+    }
+
+    function renderResults() {
+      const results = document.getElementById("results");
+      const count = document.getElementById("result-count");
+      if (!results || !count) return;
+
+      const normalizedQuery = query.trim().toLocaleLowerCase();
+      const matchingCards = cards.filter(function(card) {
+        const sectionMatches = activeSection === "すべて" || card.section === activeSection;
+        const searchable = [card.ja, card.en, card.section, card.summary].join(" ").toLocaleLowerCase();
+        return sectionMatches && (!normalizedQuery || searchable.includes(normalizedQuery));
+      });
+
+      count.textContent = matchingCards.length + "件";
+      if (!matchingCards.length) {
+        results.innerHTML = '<div class="empty-state">該当するカードはありません。日本語名または英語名を短くして検索してください。</div>';
+        return;
+      }
+
+      results.innerHTML = matchingCards.map(function(card) {
+        return '<button class="result-card" type="button" data-open="' + escapeHTML(card.id) + '">' +
+          '<div class="result-topline"><span class="section-tag">' + escapeHTML(card.section) + '</span>' +
+          '<span class="entry-count">裁定 ' + card.rulings.length + '件 <span class="open-mark" aria-hidden="true">›</span></span></div>' +
+          '<h3>' + escapeHTML(card.ja) + '</h3>' +
+          '<p class="english-name">' + escapeHTML(card.en) + '</p>' +
+          '<p class="result-excerpt">' + escapeHTML(card.summary) + '</p>' +
+          '</button>';
+      }).join("");
+    }
+
+    function renderOverview() {
+      main.innerHTML =
+        '<section class="hero">' +
+          '<p class="eyebrow">April 2005 · Goat Format</p>' +
+          '<h1>カード名から<br><span>裁定を探す</span></h1>' +
+          '<p class="hero-copy">ゴートフォーマットの個別カード裁定を、日本語名または英語名で検索できます。現在は表示・記述方法を確認するための試作収録です。</p>' +
+          '<div class="hero-stats"><span class="stat-number">03</span><span>試験収録カード</span><span class="stat-divider" aria-hidden="true"></span><span>画像なし・テキスト検索</span></div>' +
+        '</section>' +
+        '<section class="catalog" aria-labelledby="catalog-title">' +
+          '<div class="section-heading"><h2 id="catalog-title">収録カード</h2><span class="result-count" id="result-count"></span></div>' +
+          '<label class="search-wrap">' +
+            '<svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.3 4.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>' +
+            '<input id="search" type="search" autocomplete="off" placeholder="日本語名・英語名で検索" value="' + escapeHTML(query) + '" aria-label="カード名を検索">' +
+          '</label>' +
+          '<div class="filter-row" aria-label="掲載区分で絞り込む">' +
+            ["すべて", "A–C", "L–O", "U–Z"].map(function(section) {
+              return '<button class="filter-button" type="button" data-section="' + escapeHTML(section) + '" aria-pressed="' + (activeSection === section) + '">' + escapeHTML(section) + '</button>';
+            }).join("") +
+          '</div>' +
+          '<div class="results" id="results"></div>' +
+          '<aside class="source-note">各項目はGoatFormat.comの掲載内容を日本語で要約しています。カード名は<a href="https://www.db.yugioh-card.com/yugiohdb/" target="_blank" rel="noreferrer">遊戯王OCG公式カードデータベース</a>で確認します。<br><a href="' + goatSources.rulings + '" target="_blank" rel="noreferrer">個別裁定一覧</a> · <a href="' + goatSources.rules + '" target="_blank" rel="noreferrer">ルール方針</a></aside>' +
+        '</section>';
+
+      renderResults();
+      document.getElementById("search").addEventListener("input", function(event) {
+        query = event.target.value;
+        renderResults();
+      });
+      main.querySelectorAll("[data-section]").forEach(function(button) {
+        button.addEventListener("click", function() {
+          activeSection = button.dataset.section;
+          main.querySelectorAll("[data-section]").forEach(function(item) {
+            item.setAttribute("aria-pressed", String(item === button));
+          });
+          renderResults();
+        });
+      });
+    }
+
+    function renderRuling(card, ruling) {
+      const kindClass = ruling.kind === "Q&A" ? " qa" : (ruling.kind.indexOf("当時") === 0 ? " history" : "");
+      const question = ruling.question
+        ? '<div class="question-block"><span class="question-label">質問</span><p class="question-text">' + escapeHTML(ruling.question) + '</p></div>'
+        : "";
+      const date = ruling.sourceDate ? '<span class="source-date">' + escapeHTML(ruling.sourceDate) + '</span>' : "";
+
+      return '<article class="ruling-item" id="' + escapeHTML(ruling.id) + '">' +
+        '<div class="ruling-item-top"><span class="kind-tag' + kindClass + '">' + escapeHTML(ruling.kind) + '</span>' +
+        '<button class="copy-ruling" type="button" data-share-ruling="' + escapeHTML(ruling.id) + '" aria-label="この裁定の共有リンクをコピー">この裁定を共有 ↗</button></div>' +
+        question +
+        '<span class="answer-label">' + (question ? "回答" : "要点") + '</span>' +
+        '<p class="answer-text">' + escapeHTML(ruling.answer) + '</p>' +
+        '<div class="ruling-source"><span>出典</span><span class="source-type">' + escapeHTML(ruling.sourceType) + '</span>' + date +
+        '<a href="' + escapeHTML(ruling.sourceUrl) + '" target="_blank" rel="noreferrer">原文ページ ↗</a></div>' +
+        '</article>';
+    }
+
+    function renderDetail(card) {
+      const historical = card.historicalNote
+        ? '<aside class="historical-note"><h2>現行OCGとの比較</h2><p>' + escapeHTML(card.historicalNote.text) + '</p><a href="' + escapeHTML(card.historicalNote.url) + '" target="_blank" rel="noreferrer">公式カードデータベースで確認 ↗</a></aside>'
+        : "";
+
+      main.innerHTML =
+        '<div class="detail-shell">' +
+          '<button class="back-button" type="button" data-back><span aria-hidden="true">←</span> カード一覧へ戻る</button>' +
+          '<section class="detail-hero">' +
+            '<p class="eyebrow">' + escapeHTML(card.section) + ' · Goat Format</p>' +
+            '<h1>' + escapeHTML(card.ja) + '</h1>' +
+            '<p class="detail-english">' + escapeHTML(card.en) + '</p>' +
+            '<div class="detail-meta"><span class="section-tag">' + escapeHTML(card.section) + '</span>' +
+            '<a class="official-link" href="' + escapeHTML(card.officialUrl) + '" target="_blank" rel="noreferrer">公式日本語名を確認 ↗</a></div>' +
+          '</section>' +
+          '<section class="summary-box"><p class="summary-label">裁定の要約</p><p>' + escapeHTML(card.summary) + '</p></section>' +
+          '<section aria-labelledby="rulings-title"><div class="rulings-heading"><h2 id="rulings-title">裁定・Q&A</h2><span>' + card.rulings.length + '件</span></div>' +
+          '<div class="ruling-list">' + card.rulings.map(function(ruling) { return renderRuling(card, ruling); }).join("") + '</div></section>' +
+          historical +
+          '<div class="detail-sources"><span>カード名の確認</span><a href="' + escapeHTML(card.officialUrl) + '" target="_blank" rel="noreferrer">遊戯王OCG公式カードデータベース ↗</a>' +
+          '<span>裁定の収録元</span><a href="' + escapeHTML(card.sourcePage) + '" target="_blank" rel="noreferrer">GoatFormat.com ↗</a></div>' +
+          '<div class="detail-actions"><button class="action-button" type="button" data-share-card>カードページを共有 ↗</button></div>' +
+        '</div>';
+
+      if (location.hash) {
+        requestAnimationFrame(function() {
+          const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (target) target.scrollIntoView({ block: "center" });
+        });
+      }
+    }
+
+    function render() {
+      const card = currentCard();
+      if (card) renderDetail(card);
+      else renderOverview();
+    }
+
+    main.addEventListener("click", function(event) {
+      const openButton = event.target.closest("[data-open]");
+      if (openButton) {
+        const url = new URL(location.href);
+        url.search = "";
+        url.searchParams.set("card", openButton.dataset.open);
+        url.hash = "";
+        history.pushState({}, "", url);
+        render();
+        window.scrollTo(0, 0);
+        return;
+      }
+
+      if (event.target.closest("[data-back]")) {
+        const url = new URL(location.href);
+        url.search = "";
+        url.hash = "";
+        history.pushState({}, "", url);
+        render();
+        window.scrollTo(0, 0);
+        return;
+      }
+
+      if (event.target.closest("[data-share-card]")) {
+        const card = currentCard();
+        if (card) copyText(cardShareUrl(card));
+        return;
+      }
+
+      const shareRuling = event.target.closest("[data-share-ruling]");
+      if (shareRuling) {
+        const card = currentCard();
+        const ruling = card && card.rulings.find(function(item) { return item.id === shareRuling.dataset.shareRuling; });
+        if (card && ruling) copyText(rulingShareUrl(card, ruling));
+      }
+    });
+
+    window.addEventListener("popstate", render);
+    render();
+  </script>
+</body>
+</html>
