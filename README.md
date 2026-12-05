@@ -1,0 +1,1 @@
+# goatformat-rulings-ja
