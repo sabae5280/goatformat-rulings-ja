@@ -16,8 +16,8 @@
   const groups = entries.filter(c=>c.type==='group');
   const qaCount = c => c.rulings.filter(r=>r.kind==='Q&A').length;
   const totalQA = entries.reduce((n,c)=>n+qaCount(c),0);
-  const filters = {any:'全項目',qa:'Q&Aあり',review:'要確認'};
-  const initial = () => ({query:'',section:'',type:'all',filter:'any',page:1});
+
+  const initial = () => ({query:'',section:'',type:'all',filter:'any',attribute:'',race:'',level:'',page:1});
   let state=initial(), toastTimer;
   if (!sections.every(s=>entries.some(c=>c.type!=='group' && c.section===s)) || !groups.length) {
     main.innerHTML='<p role="alert">裁定データを読み込めませんでした。ページを再読み込みしてください。</p>';
@@ -43,7 +43,7 @@
   function review(c) {
     return c.status==='要確認' ? '<span class="review">要確認</span>' : '';
   }
-      function showToast(message) {
+  function showToast(message) {
       toast.textContent = message;
       toast.classList.add("visible");
       clearTimeout(toastTimer);
@@ -91,6 +91,7 @@
       if (state.section && c.section!==state.section) continue;
       if (state.type!=='all' && c.type!==state.type) continue;
       if (state.filter==='qa' && !count || state.filter==='review' && c.status!=='要確認') continue;
+      if (fields.some(k=>state[k] && String(c[k])!==state[k])) continue;
       const inName=t=>names.some(n=>n.includes(t));
       if(!tokens.every(t=>inName(t)||body.includes(t))) continue;
       const score=!whole?0:names.includes(whole)?4:names.some(n=>n.startsWith(whole))?3:tokens.every(inName)?2:1;
@@ -98,74 +99,7 @@
     }
     return hits.sort((a,b)=>b.score-a.score);
   }
-  function renderResults() {
-    const matches=match();
-    const pages=Math.max(1,Math.ceil(matches.length/size));
-    state.page=Math.min(pages,Math.max(1,state.page));
-    const start=(state.page-1)*size;
-    const slice=matches.slice(start,start+size);
-    const groupCount=matches.filter(x=>x.c.type==='group').length;
-    document.querySelector('#result-count').textContent='カード '+format(matches.length-groupCount)+'枚 · 共通 '+groupCount+'件';
-    document.querySelector('#results').innerHTML=slice.map(({c,count})=>
-      '<a class="result-card" href="?card='+encodeURIComponent(c.id)+'" data-open="'+esc(c.id)+'">'+
-      '<div class="result-topline">'+tag(c)+'<span class="entry-count">'+review(c)+
-      (count?'Q&A '+count+'件':'基本情報')+'<span class="open-mark" aria-hidden="true">›</span></span></div>'+
-      '<h3>'+esc(c.ja)+'</h3><p class="english-name" lang="en">'+esc(c.en)+'</p>'+
-      '<p class="result-excerpt">'+esc(c.summary)+'</p></a>'
-    ).join('')||'<div class="empty-state">該当する項目がありません。検索語を短くするか、絞り込みを解除してください。</div>';
-    document.querySelector('.pagination').innerHTML=pages===1?'':
-      '<button class="action-button" data-step="-1" '+(state.page===1?'disabled':'')+'>← 前へ</button>'+
-      '<span>'+state.page+' / '+pages+'</span>'+
-      '<button class="action-button" data-step="1" '+(state.page===pages?'disabled':'')+'>次へ →</button>';
-  }
-  function renderOverview() {
-    document.title='ゴートフォーマット裁定 | 日本語版';
-    const options=(pairs,value)=>pairs.map(([v,l])=>'<option value="'+v+'" '+(value===v?'selected':'')+'>'+l+'</option>').join('');
-    main.innerHTML=`
-      <section class="hero">
-        <p class="eyebrow">April 2005 · Goat Format</p>
-        <h1>ゴートフォーマット<span>裁定検索</span></h1>
-        <label class="search-wrap">
-          <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.3 4.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          <input id="search" type="search" autocomplete="off" placeholder="カード名・読み・英語名・裁定内容" aria-label="裁定検索" value="${esc(state.query)}">
-        </label>
-        <div class="hero-stats"><span>カード <b class="stat-number">${format(entries.length-groups.length)}</b>枚</span>
-        <span>共通裁定 <b class="stat-number">${groups.length}</b>件</span>
-        <span>Q&A <b class="stat-number">${totalQA}</b>件</span></div>
-      </section>
-      <section class="catalog" aria-labelledby="catalog-title">
-        <div class="tools">
-          <div class="filter-row" role="group" aria-label="種類">${Object.entries(types).map(([key,label])=>
-            '<button class="filter-button" data-type="'+key+'" aria-pressed="'+(key===state.type)+'">'+label+'</button>').join('')}</div>
-          <div class="options">
-            <select aria-label="英語名の区分" id="section">${options([['','英語名 A–Z'],...sections.map(s=>[s,s])],state.section)}</select>
-            <select aria-label="掲載内容" id="filter">${options(Object.entries(filters),state.filter)}</select>
-            <button class="reset" data-reset>リセット</button>
-          </div>
-        </div>
-        <div class="section-heading" tabindex="-1"><h2 id="catalog-title">裁定一覧</h2><span class="result-count" id="result-count" role="status"></span></div>
-        <div class="results" id="results"></div>
-        <nav class="pagination" aria-label="検索結果のページ"></nav>
-        <aside class="source-note">収録の有無は大会での使用可否を示すものではありません。裁定はゴートフォーマットの資料を基にした未監修の要約です。<br>
-          ${external('https://www.goatformat.com/indivrulings.html','個別裁定一覧')} · ${external('https://www.goatformat.com/rules.html','ルール方針')}</aside>
-      </section>`;
-    renderResults();
-  }
-  function renderRuling(card,r) {
-    const qa=r.kind==='Q&A';
-    const head=qa?'Q&A':r.kind;
-    return `<article class="ruling-item" id="${esc(r.id)}">
-      <div class="ruling-item-top"><span class="kind-tag${qa?' qa':''}">${esc(head)}</span>
-        <button class="copy-ruling" data-share-ruling="${esc(r.id)}">この裁定を共有 ↗</button></div>
-      ${r.question?'<div class="question-block"><span class="question-label">質問</span><p class="question-text">'+rich(r.question,card)+'</p></div>':''}
-      ${qa?'<span class="answer-label">回答</span>':''}
-      <p class="answer-text">${rich(r.answer,card)}</p>
-      <div class="ruling-source"><span class="source-type">${esc(r.sourceType)}</span>
-        ${r.origin?'<span>'+esc(r.origin)+'</span>':''}
-        ${r.sourceDate?'<span class="source-date">'+esc(r.sourceDate)+'</span>':''}
-        ${external(r.sourceUrl,'原文ページ')}
-        ${r.managementId?'<span>'+esc(r.managementId)+'</span>':''}</div></article>`;
-  }
+  const recent=["goat-5655","goat-5650","goat-5381","goat-4913","goat-5823","goat-5880","goat-5505","goat-5719","goat-6217","goat-6284","goat-5350","goat-5822","goat-4985","goat-5888","goat-5515","goat-5517","goat-5513","goat-5786","goat-6385","goat-4948","goat-5837","goat-5605","goat-5560","goat-5016","goat-5247","goat-6044","goat-6042","goat-4885","goat-5124","goat-5496","goat-5595","goat-5433","goat-5399","goat-6085","goat-4966","goat-5530","goat-4608","goat-6027","goat-4737","goat-5622","goat-5817","goat-6236","goat-6073","goat-5649","goat-6206","goat-5334","goat-5410","goat-6314","goat-4580","goat-4880","goat-5965","goat-5990","goat-5212"];
   function related(title,items) {
     if (!items.length) return '';
     return '<section><div class="rulings-heading"><h2>'+title+'</h2></div><div class="links">'+items.join('')+'</div></section>';
@@ -181,15 +115,16 @@
     });
     const info=[card.attribute,card.race,card.level?'星'+card.level:'',...(card.monsterTags||[])].filter(Boolean).join(' ・ ');
     const historyNote=card.historicalNote;
-    main.innerHTML=`<div class="detail-shell">
+    detail.innerHTML=`<div class="detail-shell">
       <button class="back-button" data-back>← 一覧へ戻る</button>
       <section class="detail-hero">
+        ${card.type==='group'?'':'<div class="card-blank '+card.type+'">画像<br>準備中</div>'}<div>
         <p class="eyebrow">Goat Format · ${esc(card.section)}</p>
         <h1 tabindex="-1">${esc(card.ja)}</h1>
         <p class="detail-english" lang="en">${esc(card.en)}</p>
         <div class="detail-meta">${tag(card)}${info?'<span class="entry-count">'+esc(info)+'</span>':''}
           ${card.officialUrl?external(card.officialUrl,'公式日本語名'):''}</div>
-      </section>
+      </div></section>
       ${card.reviewNotes.length?'<aside class="historical-note review-notice"><h2>要確認</h2><p>'+rich(card.reviewNotes.join('\n'),card)+'</p></aside>':''}
       ${related('該当する共通裁定',relatedLinks(card.groupIds))}
       <section><div class="rulings-heading"><h2>基本情報</h2></div>
@@ -202,65 +137,246 @@
       <div class="detail-sources"><span>裁定の収録元</span>${external(card.sourcePage,'GoatFormat.com')}<span>${esc(card.dataId)}</span></div>
       <div class="detail-actions"><button class="action-button" data-share-card>ページを共有 ↗</button></div>
     </div>`;
-    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'center'});
+    if (location.hash) revealAnchor();
   }
-  function render() {
-    const c=currentCard();
-    if(c) renderDetail(c);
-    else renderOverview();
+  const $=selector=>document.querySelector(selector);
+  const overview=$('#overview'), detail=$('#detail'), menu=$('#siteMenu'), input=$('#search');
+  const fields=['attribute','race','level'];
+  const available=['section','filter',...fields];
+  const savedKey='goat-ja:ruling-favorites:1';
+  const readSaved=()=>{
+    try {
+      const stored=JSON.parse(localStorage.getItem(savedKey)||'[]');
+      return stored.filter(([id,key])=>byId.get(id)?.rulings.some(r=>r.id===key));
+    } catch {return []}
+  };
+  let favorites=readSaved();
+  let nudge, pressed;
+  const saved=(id,key)=>favorites.some(([c,r])=>c===id && r===key);
+  function renderSaved(){
+    const ids=[...new Set(favorites.map(f=>f[0]))];
+    $('#saved').innerHTML=ids.map(id=>{
+      const card=byId.get(id);
+      const list=card.rulings.filter(r=>saved(id,r.id));
+      const target=r=>'<a href="?card='+encodeURIComponent(id)+'#'+esc(r.id)+'" data-open="'+esc(id)+'">'+esc(r.question||r.answer)+'</a>';
+      return '<details><summary>'+esc(card.ja)+'（'+list.length+'件）</summary>'+list.map(target).join('')+'</details>';
+    }).join('')||'<p>まだお気に入りはありません。</p>';
   }
-  function update() {state.page=1;renderResults();}
-  main.addEventListener('input',e=>{
-    if(e.target.id==='search') {state.query=e.target.value;update();}
-  });
-  main.addEventListener('change',e=>{
-    if(['section','filter'].includes(e.target.id)) {state[e.target.id]=e.target.value;update();}
-  });
+  function star(id,key){
+    const on=saved(id,key);
+    return '<button class="star" data-star="'+esc(key)+'" aria-pressed="'+on+'" aria-label="お気に入り'+(on?'から削除':'に追加')+'">'+(on?'★':'☆')+'</button>';
+  }
+  function toggleSaved(b){
+    const id=currentCard().id, key=b.dataset.star;
+    const exists=saved(id,key);
+    const updated=exists?favorites.filter(([c,r])=>c!==id||r!==key):[[id,key],...favorites];
+    if(new Set(updated.map(([c])=>c)).size>25) return showToast('お気に入りは25枚までです');
+    try {localStorage.setItem(savedKey,JSON.stringify(updated))}
+    catch {return showToast('この端末には保存できませんでした')}
+    favorites=updated;
+    const parent=b.parentElement;
+    b.outerHTML=star(id,key);
+    parent.querySelector('.star').focus({preventScroll:true});
+    showToast(exists?'お気に入りから削除しました':'お気に入りに保存しました');
+  }
+  function renderRuling(card,r){
+    const qa=r.kind==='Q&A';
+    const top='<div class="ruling-item-top">'+star(card.id,r.id)+'<button class="copy-ruling" data-share-ruling="'+esc(r.id)+'">この裁定を共有 ↗</button></div>';
+    const answer='<div class="answer">'+(qa?'<span class="badge a">A</span>':'')+'<p class="answer-text">'+rich(r.answer,card)+'</p></div>';
+    const source='<div class="ruling-source">'+[r.sourceType,r.origin,r.sourceDate].filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join('')+
+      external(r.sourceUrl,'原文ページ')+(r.managementId?'<span>'+esc(r.managementId)+'</span>':'')+'</div>';
+    const label='<span class="badge kind-tag qa">Q</span>';
+    const question=qa?'<summary>'+label+'<span class="question-text">'+rich(r.question,card)+'</span></summary>':'';
+    const tag=qa?'details':'article';
+    return '<'+tag+' class="ruling-item '+(qa?'qa-item':'basic')+'" id="'+esc(r.id)+'">'+question+answer+top+source+'</'+tag+'>';
+  }
+  function revealAnchor(){
+    const target=document.getElementById(location.hash.slice(1));
+    if(!target||!detail.contains(target))return;
+    if(target.matches('details'))target.open=true;
+    target.scrollIntoView({block:'center'});
+  }
+  function controls(){
+    $('.filter-row').innerHTML=Object.entries(types).map(([key,label])=>
+      '<button class="filter-button" data-type="'+key+'">'+label+'</button>').join('');
+    for(const k of ['section',...fields]){
+      const options=k==='section'?sections:[...new Set(entries.map(c=>c[k]).filter(Boolean))].sort((a,b)=>k==='level'?a-b:a.localeCompare(b,'ja'));
+      const select=$('#'+k);
+      select.add(new Option(k==='section'?'A–Z':'すべて',''));
+      for(const v of options)select.add(new Option(k==='level'?'星'+v:v,v));
+    }
+    $('.stats').innerHTML='<span>登録カード <b>'+format(entries.length-groups.length)+'</b>枚</span><button data-list="group">共通裁定 <b>'+groups.length+'</b>件</button><button data-list="qa">Q&amp;A <b>'+totalQA+'</b>件</button>';
+    $('#recent').innerHTML=recent.filter(id=>byId.has(id)).map(id=>link(byId.get(id))).join('');
+    $('#notice p').textContent=$('#noticeText').textContent=$('.notice-track').textContent;
+  }
+  function advanced(on){
+    $('#advancedPanel').hidden=!on;
+    $('#advancedToggle').setAttribute('aria-expanded',String(on));
+  }
+  function help(on){
+    $('#searchHelpBody').hidden=!on;
+    $('#searchHelp').setAttribute('aria-expanded',String(on));
+  }
+  function sync(){
+    input.value=state.query;
+    $('#clearButton').hidden=!input.value;
+    for(const key of available) $('#'+key).value=state[key];
+    main.querySelectorAll('[data-type]').forEach(b=>b.setAttribute('aria-pressed',String(state.type===b.dataset.type)));
+    const conditions=['type','section',...fields].filter(k=>k==='type'?state.type!=='all':state[k]);
+    $('#conditions').innerHTML=conditions.map(k=>'<button data-remove="'+k+'">'+esc(k==='type'?types[state.type]:k==='level'?'星'+state[k]:state[k])+' ×</button>').join('');
+  }
+  function renderRow({c,count,score}){
+    const words=state.query.trim().split(/\s+/).map(norm).filter(Boolean);
+    const snippet=words.length && score===1 && c.rulings.find(q=>q.kind==='Q&A' && words.some(w=>norm(q.question+q.answer).includes(w)));
+    const open='<a class="result-card" href="?card='+encodeURIComponent(c.id)+'" data-open="'+esc(c.id)+'">';
+    return '<article class="result-row">'+open+tag(c)+'<div><h3>'+esc(c.ja)+'</h3><small lang="en">'+esc(c.en)+'</small></div>'+
+      '<span class="meta">'+review(c)+(count?'Q&A '+count+'件':'')+'</span><span class="arrow">›</span></a>'+
+      (snippet?'<a class="snippet" data-open="'+esc(c.id)+'" href="?card='+encodeURIComponent(c.id)+'#'+esc(snippet.id)+'"><span class="badge">Q</span> '+esc(snippet.question)+'<small>回答　'+esc(snippet.answer)+'</small><b>このQ&Aを開く →</b></a>':'')+'</article>';
+  }
+  function renderResults(){
+    const matches=match(), pages=Math.max(1,Math.ceil(matches.length/size));
+    state.page=Math.min(pages,Math.max(1,state.page));
+    const start=(state.page-1)*size;
+    const slice=matches.slice(start,start+size);
+    const groupCount=matches.filter(x=>x.c.type==='group').length;
+    const unfiltered=!state.query.trim() && !state.section && state.type==='all' && state.filter==='any' && !fields.some(k=>state[k]);
+    $('#catalog-title').textContent=state.query.trim()?'「'+state.query.trim()+'」の検索結果':unfiltered?'登録カード一覧':'絞り込み結果';
+    $('#result-count').textContent=(matches.length!==groupCount?'カード '+format(matches.length-groupCount)+'枚':'')+(groupCount?' 共通 '+groupCount+'件':'')+(!matches.length?'0件':'');
+    let previous;
+    $('#results').innerHTML=slice.map(row=>{
+      const type=row.score>=2?'カード名に該当':'裁定内容に該当';
+      const heading=state.query.trim() && previous!==type?'<h3 class="group-title">'+type+'</h3>':'';
+      previous=type;
+      return heading+renderRow(row);
+    }).join('')||'<p>該当する項目がありません。検索語を短くするか、絞り込みを解除してください。</p><button data-reset-all>検索条件をすべて解除</button>';
+    $('.pagination').innerHTML=pages===1?'':
+      '<button data-step="-1" '+(state.page===1?'disabled':'')+'>← 前へ</button>'+
+      '<span>'+state.page+' / '+pages+'</span>'+
+      '<button data-step="1" '+(state.page===pages?'disabled':'')+'>次へ →</button>';
+    window.syncCardMuseum(unfiltered);
+  }
+  function render(){
+    const card=currentCard();
+    overview.hidden=!!card;detail.hidden=!card;
+    document.body.classList.toggle('is-detail',!!card);
+    if(card){
+      window.syncCardMuseum(false);
+      renderDetail(card);
+    }else{
+      document.title='ゴートフォーマット裁定 | 日本語版';
+      detail.replaceChildren();sync();renderResults();
+    }
+  }
+  function jump(){
+    const h=$('.card-museum:not([hidden]) .museum-head')||$('.result-heading');
+    h.tabIndex=-1;h.focus({preventScroll:true});h.scrollIntoView({block:'start'});
+  }
+  function resetFeedback(){
+    clearTimeout(nudge);clearTimeout(pressed);
+    $('#submitSearch').removeAttribute('data-feedback');
+  }
+  function submit(){
+    resetFeedback();help(false);
+    state.query=input.value.trim();state.page=1;
+    advanced(false);sync();renderResults();
+    $('#submitSearch').dataset.feedback='sent';
+    pressed=setTimeout(resetFeedback,900);
+    jump();
+  }
   function remember(){
-    history.replaceState({catalog:state,scroll:window.scrollY},'');
+    history.replaceState({catalog:state,scroll:window.scrollY,museum:window.museumPosition()},'');
   }
-  function move(url,scroll=0) {
+  function move(url,scroll=0){
     remember();
-    history.pushState({catalog:state,scroll},'',url);
+    history.pushState({catalog:state,scroll,museum:window.museumPosition()},'',url);
     render();
-    window.scrollTo(0,scroll);
+    if(!location.hash)window.scrollTo(0,scroll);
   }
-  main.addEventListener('click',e=>{
+  function openCard(url){
+    if(!currentCard())state.listY=window.scrollY;
+    resetFeedback();help(false);
+    move(url);
+    detail.querySelector('h1').focus({preventScroll:true});
+  }
+  window.openGoatCard=id=>openCard('?card='+encodeURIComponent(id));
+  function catalog(mode){
+    remember();resetFeedback();advanced(false);help(false);
+    state=initial();
+    if(mode==='group')state.type='group';
+    if(mode==='qa')state.filter='qa';
+    window.restoreMuseum(mode==='all');
+    history.pushState({catalog:state,museum:window.museumPosition()},'',location.pathname);
+    render();
+    if(mode)jump();else window.scrollTo(0,0);
+  }
+  $('#cardSearchForm').addEventListener('submit',e=>{e.preventDefault();submit()});
+  input.addEventListener('input',()=>{
+    resetFeedback();$('#clearButton').hidden=!input.value;
+    if(input.value.trim())nudge=setTimeout(()=>$('#submitSearch').dataset.feedback='ready',2600);
+    else {state.query='';state.page=1;renderResults()}
+  });
+  $('#clearButton').onclick=()=>{input.value='';input.dispatchEvent(new Event('input'));input.focus()};
+  $('#searchHelp').onclick=()=>help($('#searchHelpBody').hidden);
+  $('#searchExample').onclick=()=>{input.value='ブレイカー　破壊輪';submit()};
+  $('#advancedToggle').onclick=()=>advanced($('#advancedPanel').hidden);
+  $('#showResults').onclick=submit;
+  for(const k of available)$('#'+k).onchange=e=>{
+    state[k]=e.target.value;state.page=1;state.query=input.value;sync();renderResults();
+  };
+  document.addEventListener('click',e=>{
+    if(!e.target.closest('.search-help-wrap'))help(false);
     const b=e.target.closest('button,a');
-    if(!b || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if(!b||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
     const d=b.dataset;
     if(d.open){
       e.preventDefault();
-      if(!currentCard()) state.listY=window.scrollY;
-      move(b.href);
-      main.querySelector('h1').focus({preventScroll:true});
-    } else if('back' in d){
-      const url=new URL(location.href);
-      url.search='';url.hash='';
-      move(url,state.listY||0);
-    } else if(d.type) {
-      state.type=d.type;
-      main.querySelectorAll('[data-type]').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));
-      update();
-    } else if('reset' in d) {
-      state=initial(); renderOverview();main.querySelector('#search').focus({preventScroll:true});
-    } else if(d.step) {
-      state.page+=Number(d.step); renderResults();
-      const h=main.querySelector('.section-heading');
-      h.focus({preventScroll:true});h.scrollIntoView();
-    } else if('shareCard' in d || d.shareRuling) share(currentCard(),d.shareRuling);
+      if(menu.open)menu.close();
+      openCard(b.href);
+    }else if('back' in d){
+      move(location.pathname,state.listY||0);
+    }else if('home' in d){
+      e.preventDefault();catalog();
+    }else if(d.list){
+      if(menu.open)menu.close();
+      catalog(d.list);
+    }else if(d.type || d.remove || 'reset' in d || 'resetAll' in d){
+      state.query=input.value;
+      if(d.type)state.type=d.type;
+      else if(d.remove)state[d.remove]=initial()[d.remove];
+      else state={...initial(),query:'resetAll' in d?'':input.value};
+      state.page=1;sync();renderResults();
+    }else if(d.step){
+      state.page+=Number(d.step);renderResults();jump();
+    }else if(d.star)toggleSaved(b);
+    else if('shareCard' in d || d.shareRuling)share(currentCard(),d.shareRuling);
   });
+  $('#menuButton').onclick=()=>{favorites=readSaved();renderSaved();menu.showModal();$('.site-menu__drawer').scrollTop=0};
+  $('#menuClose').onclick=()=>menu.close();
+  menu.addEventListener('click',e=>{if(e.target===menu)menu.close()});
+  $('#noticeOpen').onclick=()=>$('#notice').showModal();
+  $('#shareButton').onclick=async()=>{
+    menu.close();
+    const url=new URL('./',location.href).href;
+    if(navigator.share){
+      try {await navigator.share({title:'ゴートフォーマット裁定',url});return}
+      catch(e){if(e.name==='AbortError')return}
+    }
+    copyText(url);
+  };
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')help(false)});
+  $('#backToTop').onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
   history.scrollRestoration='manual';
   window.addEventListener('popstate',e=>{
+    if(menu.open)menu.close();
     state=e.state?.catalog||initial();
+    if(e.state?.museum)window.restoreMuseum(e.state.museum.list,e.state.museum.index);
     render();
-    if(!location.hash) window.scrollTo(0,e.state?.scroll||0);
+    if(!location.hash)window.scrollTo(0,e.state?.scroll||0);
   });
-  document.querySelector('[data-home]').addEventListener('click',e=>{
-    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;
-    e.preventDefault();remember();
-    const url=new URL(location.href);url.search='';url.hash='';
-    state=initial();history.pushState({catalog:state},'',url);renderOverview();window.scrollTo(0,0);
-  });
+  window.addEventListener('pageshow',e=>{if(e.persisted&&menu.open)menu.close()});
+  const topVisibility=()=>{$('#backToTop').hidden=window.scrollY<180};
+  window.addEventListener('scroll',topVisibility,{passive:true});
+  controls();
+  document.documentElement.classList.add('archive-ready');
   render();
 })();
