@@ -95,7 +95,9 @@
     const face = document.createElement('span');
     face.className='card-blank '+card.type;
     face.textContent=card.ja;
-    faces.append(face);
+    if (window.goatArt.has(card)) {
+      window.goatArt.attach(faces,card,false,()=>{ faces.replaceChildren(face); if (tile.classList.contains("is-center")) section.querySelector(".museum-note").textContent = "カード画像 準備中"; });
+    } else faces.append(face);
     tile.append(faces);
     tile.onclick = () => {
       if (opening) return;
@@ -146,6 +148,12 @@
       const active = cards[nextSelected];
       selected = nextSelected;
       title.textContent = active.ja;
+      const english = document.createElement('span');
+      english.className = 'museum-en';
+      english.lang = 'en';
+      english.textContent = active.en;
+      title.append(english);
+      section.querySelector('.museum-note').textContent = window.goatArt.has(active) ? '' : 'カード画像 準備中';
       position.textContent = (selected + 1) + ' / ' + cards.length;
       slider.value = selected;
       slider.setAttribute('aria-valuetext', active.ja);

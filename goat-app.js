@@ -1,5 +1,6 @@
 (() => {
   'use strict';
+  const art = window.goatArt;
   const main = document.querySelector('#main');
   const toast = document.querySelector('#toast');
   const entries = window.goatEntries;
@@ -118,7 +119,7 @@
     detail.innerHTML=`<div class="detail-shell">
       <button class="back-button" data-back>← 一覧へ戻る</button>
       <section class="detail-hero">
-        ${card.type==='group'?'':'<div class="card-blank '+card.type+'">画像<br>準備中</div>'}<div>
+        ${card.type==='group'?'':art.has(card)?'<button class="goat-art detail-art" data-zoom aria-label="'+esc(card.ja)+'のカード画像を拡大"></button>':'<div class="card-blank '+card.type+'">画像<br>準備中</div>'}<div>
         <p class="eyebrow">Goat Format · ${esc(card.section)}</p>
         <h1 tabindex="-1">${esc(card.ja)}</h1>
         <p class="detail-english" lang="en">${esc(card.en)}</p>
@@ -137,6 +138,10 @@
       <div class="detail-sources"><span>裁定の収録元</span>${external(card.sourcePage,'GoatFormat.com')}<span>${esc(card.dataId)}</span></div>
       <div class="detail-actions"><button class="action-button" data-share-card>ページを共有 ↗</button></div>
     </div>`;
+    const picture = detail.querySelector('[data-zoom]');
+    if (picture) art.attach(picture,card,false,()=>{
+      picture.outerHTML='<div class="card-blank '+card.type+'">画像<br>準備中</div>';
+    });
     if (location.hash) revealAnchor();
   }
   const $=selector=>document.querySelector(selector);
@@ -159,7 +164,7 @@
       const card=byId.get(id);
       const list=card.rulings.filter(r=>saved(id,r.id));
       const target=r=>'<a href="?card='+encodeURIComponent(id)+'#'+esc(r.id)+'" data-open="'+esc(id)+'">'+esc(r.question||r.answer)+'</a>';
-      return '<details><summary>'+esc(card.ja)+'（'+list.length+'件）</summary>'+list.map(target).join('')+'</details>';
+      return '<details><summary>'+(art.has(card)?'<span class="goat-art thumb" data-picture="'+esc(id)+'"></span>':'')+esc(card.ja)+'（'+list.length+'件）</summary>'+list.map(target).join('')+'</details>';
     }).join('')||'<p>まだお気に入りはありません。</p>';
   }
   function star(id,key){
@@ -229,7 +234,7 @@
     const words=state.query.trim().split(/\s+/).map(norm).filter(Boolean);
     const snippet=words.length && score===1 && c.rulings.find(q=>q.kind==='Q&A' && words.some(w=>norm(q.question+q.answer).includes(w)));
     const open='<a class="result-card" href="?card='+encodeURIComponent(c.id)+'" data-open="'+esc(c.id)+'">';
-    return '<article class="result-row">'+open+tag(c)+'<div><h3>'+esc(c.ja)+'</h3><small lang="en">'+esc(c.en)+'</small></div>'+
+    return '<article class="result-row">'+open+(art.has(c)?'<span class="goat-art thumb" data-picture="'+esc(c.id)+'"></span>':'')+tag(c)+'<div><h3>'+esc(c.ja)+'</h3><small lang="en">'+esc(c.en)+'</small></div>'+
       '<span class="meta">'+review(c)+(count?'Q&A '+count+'件':'')+'</span><span class="arrow">›</span></a>'+
       (snippet?'<a class="snippet" data-open="'+esc(c.id)+'" href="?card='+encodeURIComponent(c.id)+'#'+esc(snippet.id)+'"><span class="badge">Q</span> '+esc(snippet.question)+'<small>回答　'+esc(snippet.answer)+'</small><b>このQ&Aを開く →</b></a>':'')+'</article>';
   }
@@ -249,6 +254,9 @@
       previous=type;
       return heading+renderRow(row);
     }).join('')||'<p>該当する項目がありません。検索語を短くするか、絞り込みを解除してください。</p><button data-reset-all>検索条件をすべて解除</button>';
+    for (const el of $('#results').querySelectorAll('[data-picture]')) {
+      art.attach(el,byId.get(el.dataset.picture),false,()=>el.remove());
+    }
     $('.pagination').innerHTML=pages===1?'':
       '<button data-step="-1" '+(state.page===1?'disabled':'')+'>← 前へ</button>'+
       '<span>'+state.page+' / '+pages+'</span>'+
@@ -347,10 +355,18 @@
       state.page=1;sync();renderResults();
     }else if(d.step){
       state.page+=Number(d.step);renderResults();jump();
+    }else if('zoom' in d){
+      const zoom=$('#cardZoom');
+      art.attach(zoom.querySelector('.goat-art'),currentCard(),true,()=>{zoom.close();showToast('画像を読み込めませんでした')});
+      zoom.showModal();
     }else if(d.star)toggleSaved(b);
     else if('shareCard' in d || d.shareRuling)share(currentCard(),d.shareRuling);
   });
-  $('#menuButton').onclick=()=>{favorites=readSaved();renderSaved();menu.showModal();$('.site-menu__drawer').scrollTop=0};
+  $('#cardZoom').onclick=e=>{if(!e.target.closest('button'))$('#cardZoom').close()};
+  $('#cardZoom').onclose=()=>$('#cardZoom .goat-art').replaceChildren();
+  $('#menuButton').onclick=()=>{favorites=readSaved();renderSaved();
+    for(const el of $('#saved').querySelectorAll('[data-picture]'))art.attach(el,byId.get(el.dataset.picture),false,()=>el.remove());
+    menu.showModal();$('.site-menu__drawer').scrollTop=0};
   $('#menuClose').onclick=()=>menu.close();
   menu.addEventListener('click',e=>{if(e.target===menu)menu.close()});
   $('#noticeOpen').onclick=()=>$('#notice').showModal();
@@ -368,6 +384,7 @@
   history.scrollRestoration='manual';
   window.addEventListener('popstate',e=>{
     if(menu.open)menu.close();
+    if($('#cardZoom').open)$('#cardZoom').close();
     state=e.state?.catalog||initial();
     if(e.state?.museum)window.restoreMuseum(e.state.museum.list,e.state.museum.index);
     render();

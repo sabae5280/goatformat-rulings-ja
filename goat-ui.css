@@ -494,3 +494,38 @@ footer{font-size:12px;margin:24px auto 86px;color:var(--muted);border-left:4px s
   .site-menu #menuLabel{font-size:13px}
   .site-menu .menu-header-actions .format-switch{padding-inline:6px;gap:3px;font-size:11px}
 }
+
+.museum-caption .museum-en {
+  display: block; margin-top: 3px; font-size: clamp(.78rem, 1.8vw, 1rem);
+  font-weight: 500; line-height: 1.35; color: #b1ccd7; overflow-wrap: anywhere;
+}
+
+.goat-art { position:relative; display:inline-block; flex:none; overflow:hidden; vertical-align:middle;
+  aspect-ratio:59 / 86; padding:0; border:0; border-radius:4px; background:#101820; }
+.detail-hero .detail-art{ width:clamp(92px,25vw,158px); cursor:zoom-in; }
+.detail-art::after{content:"＋";position:absolute;right:0;bottom:0;color:white;background:#09111fcb;
+  border-radius:5px 0 0;line-height:1.3;padding:0 3px;font-size:13px}
+.goat-art img{display:block;width:100%;height:100%;object-fit:fill}
+.goat-art.thumb{width:38px}
+#saved .thumb{margin-right:8px}
+.result-card:has(.thumb)>div{min-width:0}
+.museum-faces img.trim-card,.goat-art img.trim-card{
+  object-fit:fill;border:0;border-radius:0;clip-path:inset(var(--card-inset) round 2.7% / 1.85%);
+  transform-origin:top left;transform:var(--card-fit)
+}
+.museum-piece.has-picture.casts-reflection::after{
+  background:var(--museum-art) var(--mirror-position,center bottom) / var(--mirror-size,100% 330%) no-repeat
+}
+.museum-piece.has-picture.is-center .museum-faces{filter:drop-shadow(0 0 8px #87fff82a)}
+#cardZoom{width:min(94vw,55vh,520px);padding:0;overflow:visible;background:none;border:none;cursor:zoom-out}
+#cardZoom::backdrop{background:#02070aed}
+#cardZoom form{text-align:right;margin-bottom:8px}
+#cardZoom .goat-art{display:block;width:100%}
+@media(max-width:400px){
+  .result-card:has(.thumb){display:grid;grid-template-columns:38px auto 1fr auto;gap:4px 7px}
+  .result-card .thumb{grid-row:1/3}
+  .result-card:has(.thumb)>div{grid-area:1/2/2/4}
+  .result-card:has(.thumb) .arrow{grid-area:1/4/3/5}
+  .result-card:has(.thumb) .section-tag{grid-area:2/2;padding:1px 5px}
+  .result-card:has(.thumb) .meta{grid-area:2/3}
+}

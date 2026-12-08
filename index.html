@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#101316">
   <meta name="description" content="ゴートフォーマットの個別カード裁定を、日本語名・読み・英語名や裁定内容から検索できます。">
   <title>ゴートフォーマット裁定 | 日本語版</title>
-  <link rel="stylesheet" href="./goat-ui.css?v=1">
+  <link rel="stylesheet" href="./goat-ui.css?v=2">
 </head>
 <body>
   <div class="site-notice">
@@ -96,7 +96,7 @@
           <p>検索後、カード名で基本情報を、質問で回答を開けます。英語名で探す場合は、詳細検索から頭文字の範囲を指定できます。</p>
           <p>掲載しているのはゴートフォーマットの裁定です。1103・1209・1402環境の裁定は、上の「Master Rule 2」からご覧ください。</p>
         </details>
-        <details class="menu-group"><summary>サイトについて</summary><p id="noticeText"></p><p>カード画像は準備中です。ミュージアムでは左右にスワイプし、中央のカードをタップすると裁定を確認できます。</p></details>
+        <details class="menu-group"><summary>サイトについて</summary><p id="noticeText"></p><p>メインサイトと共通のカードには画像を掲載し、未掲載の画像は「準備中」と表示しています。ミュージアムでは左右にスワイプし、中央のカードをタップすると裁定を確認できます。</p></details>
         <details class="menu-group"><summary>各種リンク集</summary>
           <a href="https://www.goatformat.com/indivrulings.html" target="_blank" rel="noopener">GoatFormat.com 個別裁定 ↗</a>
           <a href="https://www.goatformat.com/rules.html" target="_blank" rel="noopener">GoatFormat.com ルール方針 ↗</a>
@@ -105,6 +105,10 @@
     </div>
   </dialog>
   <dialog id="notice" aria-labelledby="noticeTitle"><h2 id="noticeTitle">お知らせ</h2><p></p><form method="dialog"><button>閉じる</button></form></dialog>
+  <dialog id="cardZoom" aria-label="カード画像の拡大表示">
+    <form method="dialog"><button autofocus>× 閉じる</button></form>
+    <div class="goat-art"></div>
+  </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script>window.goatEntries = [];</script>
   <script src="./goat-ac.js"></script>
@@ -116,7 +120,8 @@
   <script src="./goat-st.js"></script>
   <script src="./goat-uz.js"></script>
   <script src="./goat-groups.js"></script>
-  <script src="./goat-museum.js?v=1"></script>
-  <script src="./goat-app.js?v=2"></script>
+  <script src="./goat-images.js?v=1"></script>
+  <script src="./goat-museum.js?v=2"></script>
+  <script src="./goat-app.js?v=3"></script>
 </body>
 </html>
