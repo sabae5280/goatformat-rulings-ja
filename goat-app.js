@@ -135,7 +135,7 @@
       ${historyNote?'<aside class="historical-note"><h2>現行OCGとの比較</h2><p>'+esc(historyNote.text)+'</p>'+external(historyNote.url,'公式カードデータベース')+'</aside>':''}
       ${related('対象カード',members)}
       ${related('関連カード',relatedLinks(card.related.filter(id=>id!==card.id && !card.members?.includes(id))))}
-      <div class="detail-sources"><span>裁定の収録元</span>${external(card.sourcePage,'GoatFormat.com')}<span>${esc(card.dataId)}</span></div>
+      <div class="detail-sources"><span>裁定の収録元</span>${external(card.sourcePage,card.sourceLabel||'GoatFormat.com')}<span>${esc(card.dataId)}</span></div>
       <div class="detail-actions"><button class="action-button" data-share-card>ページを共有 ↗</button></div>
     </div>`;
     const picture = detail.querySelector('[data-zoom]');
@@ -188,12 +188,16 @@
     const qa=r.kind==='Q&A';
     const top='<div class="ruling-item-top">'+star(card.id,r.id)+'<button class="copy-ruling" data-share-ruling="'+esc(r.id)+'">この裁定を共有 ↗</button></div>';
     const answer='<div class="answer">'+(qa?'<span class="badge a">A</span>':'')+'<p class="answer-text">'+rich(r.answer,card)+'</p></div>';
-    const source='<div class="ruling-source">'+[r.sourceType,r.origin,r.sourceDate].filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join('')+
-      external(r.sourceUrl,'原文ページ')+(r.managementId?'<span>'+esc(r.managementId)+'</span>':'')+'</div>';
+    const labels=items=>items.filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join('');
+    const sources=[r,...(r.additionalSources||[])].map((src,i)=>{
+      const label=src.site ? src.site+' ｜ '+src.sourceHeading : '原文ページ';
+      return '<div class="ruling-source">'+labels([src.sourceType,i?'':r.origin,src.sourceDate])+
+        external(src.sourceUrl,label)+labels([i?'':r.managementId])+'</div>';
+    }).join('');
     const label='<span class="badge kind-tag qa">Q</span>';
-    const question=qa?'<summary>'+label+'<span class="question-text">'+rich(r.question,card)+'</span></summary>':'';
+    const question=qa?'<summary>'+label+'<span class="question-text">'+(card.supplement?review(r):'')+rich(r.question,card)+'</span></summary>':'';
     const tag=qa?'details':'article';
-    return '<'+tag+' class="ruling-item '+(qa?'qa-item':'basic')+'" id="'+esc(r.id)+'">'+question+answer+top+source+'</'+tag+'>';
+    return '<'+tag+' class="ruling-item '+(qa?'qa-item':'basic')+'" id="'+esc(r.id)+'">'+question+answer+top+sources+'</'+tag+'>';
   }
   function revealAnchor(){
     const target=document.getElementById(location.hash.slice(1));
@@ -211,6 +215,7 @@
       for(const v of options)select.add(new Option(k==='level'?'星'+v:v,v));
     }
     $('.stats').innerHTML='<span>登録カード <b>'+format(entries.length-groups.length)+'</b>枚</span><button data-list="group">共通裁定 <b>'+groups.length+'</b>件</button><button data-list="qa">Q&amp;A <b>'+totalQA+'</b>件</button>';
+    $('#supplementRecent').innerHTML=(window.goatSupplementIds||[]).filter(id=>byId.has(id)).map(id=>link(byId.get(id))).join('');
     $('#recent').innerHTML=recent.filter(id=>byId.has(id)).map(id=>link(byId.get(id))).join('');
     $('#notice p').textContent=$('#noticeText').textContent=$('.notice-track').textContent;
   }
