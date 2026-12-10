@@ -116,6 +116,8 @@
     const basics=card.rulings.filter(r=>r.kind!=='Q&A');
     const qa=card.rulings.filter(r=>r.kind==='Q&A');
     const relatedLinks=ids=>ids.filter(id=>byId.has(id)).map(id=>link(byId.get(id)));
+    const lessonLinks = (window.goatRuleTopics || []).filter(topic => topic.cards.some(cid => card.id === 'goat-' + cid))
+      .map(topic => '<a href="./rules.html#' + topic.id + '">' + esc(topic.title) + '</a>');
     const members=(card.memberNames||[]).map(n=>{
       const item=byName.get(norm(n));
       return item && card.members.includes(item.id)?link(item):'<span>'+esc(n)+'</span>';
@@ -135,6 +137,7 @@
       </div></section>
       ${card.reviewNotes.length?'<aside class="historical-note review-notice"><h2>要確認</h2><p>'+rich(card.reviewNotes.join('\n'),card)+'</p></aside>':''}
       ${card.type!=='group'?'<section class="goat-profile" aria-label="カード情報"><p>カード情報を読み込み中…</p></section>':''}
+      ${related('このカードを使う盤面図解',lessonLinks)}
       ${related('該当する共通裁定',relatedLinks(card.groupIds))}
       <section><div class="rulings-heading"><h2>基本情報</h2></div>
       ${basics.every(r=>r.answer!==card.summary)?'<div class="summary-box"><p>'+rich(card.summary,card)+'</p></div>':''}
