@@ -71,9 +71,18 @@
       note.append(element('p', matched ? matched.answer : card.summary));
       if (matched) note.append(chips(row.rulingTags[1]));
     }
-    note.append(source(card.sourcePage, card.sourceLabel || '収録裁定の出典'));
+    const heading = row.domesticRecord && card.rulings[0]?.sourceHeading;
+    const goatSource = heading ? card.sourcePage + '#:~:text=' + encodeURIComponent(heading) : card.sourcePage;
+    note.append(source(goatSource, card.sourceLabel || '収録裁定の出典'));
     if (row.priority) note.append(source('https://www.goatformat.com/basics.html','ゴートの優先権'));
     supplement.append(note);
+    if (row.domesticRecord) {
+      const history = element('div', null, 'profile-effect');
+      const links = element('div', null, 'profile-sources');
+      for (const [label, url] of row.domesticRecord.sources) links.append(source(url, label));
+      history.append(element('h4', '当時の国内資料との照合'), element('p', row.domesticRecord.note), links);
+      supplement.append(history);
+    }
     const refs = element('div', null, 'profile-sources');
     refs.append(source(row.wiki, '遊戯王カードWikiでカードを参照'));
     const guide = element('a', '国内ルール資料と裁定の読み方');
@@ -89,7 +98,7 @@
     const key = card.section.replace('–', '').toLowerCase();
     try {
       if (!parts.has(key)) {
-        const request = fetch('./profiles/' + key + '.json?v=1').then(response => {
+        const request = fetch('./profiles/' + key + '.json?v=' + (key === 'ac' ? '2' : '1')).then(response => {
           if (!response.ok) throw new Error('Profile unavailable');
           return response.json();
         }).catch(error => { parts.delete(key); throw error; });
