@@ -3,7 +3,7 @@
   const art = window.goatArt;
   const main = document.querySelector('#main');
   const toast = document.querySelector('#toast');
-  const entries = window.goatEntries;
+  const entries = window.goatVisibleEntries;
   const sections = ['A–C','D–E','F–H','I–K','L–O','P–R','S–T','U–Z'];
   const types = {all:'すべて',monster:'モンスター',spell:'魔法',trap:'罠',group:'共通裁定'};
   const size = 24;
@@ -109,7 +109,7 @@
     document.title=card.ja+' | ゴートフォーマット裁定';
     const basics=card.rulings.filter(r=>r.kind!=='Q&A');
     const qa=card.rulings.filter(r=>r.kind==='Q&A');
-    const relatedLinks=ids=>ids.map(id=>link(byId.get(id)));
+    const relatedLinks=ids=>ids.filter(id=>byId.has(id)).map(id=>link(byId.get(id)));
     const members=(card.memberNames||[]).map(n=>{
       const item=byName.get(norm(n));
       return item && card.members.includes(item.id)?link(item):'<span>'+esc(n)+'</span>';
@@ -152,14 +152,14 @@
   const readSaved=()=>{
     try {
       const stored=JSON.parse(localStorage.getItem(savedKey)||'[]');
-      return stored.filter(([id,key])=>byId.get(id)?.rulings.some(r=>r.id===key));
+      return Array.isArray(stored) ? stored.filter(pair=>Array.isArray(pair) && pair.length===2) : [];
     } catch {return []}
   };
   let favorites=readSaved();
   let nudge, pressed;
   const saved=(id,key)=>favorites.some(([c,r])=>c===id && r===key);
   function renderSaved(){
-    const ids=[...new Set(favorites.map(f=>f[0]))];
+    const ids=[...new Set(favorites.map(f=>f[0]).filter(id=>byId.has(id)))];
     $('#saved').innerHTML=ids.map(id=>{
       const card=byId.get(id);
       const list=card.rulings.filter(r=>saved(id,r.id));
@@ -175,7 +175,7 @@
     const id=currentCard().id, key=b.dataset.star;
     const exists=saved(id,key);
     const updated=exists?favorites.filter(([c,r])=>c!==id||r!==key):[[id,key],...favorites];
-    if(new Set(updated.map(([c])=>c)).size>25) return showToast('お気に入りは25枚までです');
+    if(new Set(updated.map(([c])=>c).filter(id=>byId.has(id))).size>25) return showToast('お気に入りは25枚までです');
     try {localStorage.setItem(savedKey,JSON.stringify(updated))}
     catch {return showToast('この端末には保存できませんでした')}
     favorites=updated;
@@ -215,6 +215,7 @@
       for(const v of options)select.add(new Option(k==='level'?'星'+v:v,v));
     }
     $('.stats').innerHTML='<span>登録カード <b>'+format(entries.length-groups.length)+'</b>枚</span><button data-list="group">共通裁定 <b>'+groups.length+'</b>件</button><button data-list="qa">Q&amp;A <b>'+totalQA+'</b>件</button>';
+    $('#springRecent').innerHTML=window.goatSpringIds.filter(id=>byId.has(id)).map(id=>link(byId.get(id))).join('');
     $('#supplementRecent').innerHTML=(window.goatSupplementIds||[]).filter(id=>byId.has(id)).map(id=>link(byId.get(id))).join('');
     $('#recent').innerHTML=recent.filter(id=>byId.has(id)).map(id=>link(byId.get(id))).join('');
     $('#notice p').textContent=$('#noticeText').textContent=$('.notice-track').textContent;

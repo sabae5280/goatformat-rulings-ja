@@ -288,7 +288,7 @@
   }
 
   function mount() {
-    const registeredCards = window.goatEntries.filter(card => card.type !== 'group');
+    const registeredCards = window.goatVisibleEntries.filter(card => card.type !== 'group');
     collectCards(registeredCards);
     if (!cards.length) return;
     section = document.createElement('section');
