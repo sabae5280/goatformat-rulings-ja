@@ -134,6 +134,7 @@
           ${card.officialUrl?external(card.officialUrl,'公式日本語名'):''}</div>
       </div></section>
       ${card.reviewNotes.length?'<aside class="historical-note review-notice"><h2>要確認</h2><p>'+rich(card.reviewNotes.join('\n'),card)+'</p></aside>':''}
+      ${card.type!=='group'?'<section class="goat-profile" aria-label="カード情報"><p>カード情報を読み込み中…</p></section>':''}
       ${related('該当する共通裁定',relatedLinks(card.groupIds))}
       <section><div class="rulings-heading"><h2>基本情報</h2></div>
       ${basics.every(r=>r.answer!==card.summary)?'<div class="summary-box"><p>'+rich(card.summary,card)+'</p></div>':''}
@@ -145,6 +146,8 @@
       <div class="detail-sources"><span>裁定の収録元</span>${external(card.sourcePage,card.sourceLabel||'GoatFormat.com')}<span>${esc(card.dataId)}</span></div>
       <div class="detail-actions"><button class="action-button" data-share-card>ページを共有 ↗</button></div>
     </div>`;
+    const profile = detail.querySelector('.goat-profile');
+    if (profile) window.goatProfile.mount(card, profile);
     const picture = detail.querySelector('[data-zoom]');
     if (picture) art.attach(picture,card,false,()=>{
       picture.outerHTML='<div class="card-blank '+card.type+'">画像<br>準備中</div>';
@@ -410,3 +413,4 @@
   document.documentElement.classList.add('archive-ready');
   render();
 })();
+

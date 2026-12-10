@@ -529,3 +529,20 @@ footer{font-size:12px;margin:24px auto 86px;color:var(--muted);border-left:4px s
   .result-card:has(.thumb) .section-tag{grid-area:2/2;padding:1px 5px}
   .result-card:has(.thumb) .meta{grid-area:2/3}
 }
+
+
+.goat-profile { background: #171b1e; border: 1px solid #474d50; border-radius: 4px; padding: clamp(.8rem,3vw,1.25rem); margin: 1rem 0; }
+.profile-stats { display:flex; flex-wrap:wrap; gap:.65rem 1.4rem; border-bottom:1px solid #495052; padding-bottom:.85rem; margin:0 0 1rem; }
+.profile-stats dt,.profile-caption,.goat-profile h3 small { color:#bac1c5; font-size:.8rem; }
+.profile-stats dd { margin:.15rem 0 0; font-weight:700; font-variant-numeric:tabular-nums; }
+.goat-profile h3,.goat-profile h4 { margin:.55rem 0; }
+.goat-profile h3 { display:flex; align-items:baseline; gap:.4rem .8rem; flex-wrap:wrap; }
+.profile-text { white-space:pre-line; line-height:1.8; }
+.profile-effects { margin-top:.9rem; border-top:1px solid #565e60; }
+.profile-effects summary { padding:.85rem 0; font-weight:bold; cursor:pointer; }
+.profile-effect { border-top:1px solid #454b50; padding:.65rem 0; }
+.profile-tags,.profile-sources { display:flex; flex-wrap:wrap; gap:.45rem; }
+.profile-tags span { background:#262e33; color:#e2e8ea; border:1px solid #4c5960; padding:.18rem .5rem; border-radius:3px; font-size:.85rem; }
+.profile-tags { margin:.4rem 0; }
+.goat-profile a { display:inline-block; margin:.2rem .7rem .2rem 0; color:#dfcf9d; text-underline-offset:.18em; }
+.profile-sources { font-size:.85rem; }
