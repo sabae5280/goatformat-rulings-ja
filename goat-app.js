@@ -107,6 +107,12 @@
   }
   function renderDetail(card) {
     document.title=card.ja+' | ゴートフォーマット裁定';
+    const damage = new URLSearchParams(location.search).get('damage');
+    const chartSections = ['battle','start','before','calculation','damage','after','end','battle-end','reference'];
+    const chartThumb = window.goatBattleThumb?.(card.id) || '';
+    const chartReturn = chartSections.includes(damage)
+      ? '<a class="damage-entry" href="./damage-step.html#'+damage+'">← ダメージステップ表の該当欄へ戻る</a>'
+      : '';
     const basics=card.rulings.filter(r=>r.kind!=='Q&A');
     const qa=card.rulings.filter(r=>r.kind==='Q&A');
     const relatedLinks=ids=>ids.filter(id=>byId.has(id)).map(id=>link(byId.get(id)));
@@ -117,9 +123,10 @@
     const info=[card.attribute,card.race,card.level?'星'+card.level:'',...(card.monsterTags||[])].filter(Boolean).join(' ・ ');
     const historyNote=card.historicalNote;
     detail.innerHTML=`<div class="detail-shell">
+      ${chartReturn}
       <button class="back-button" data-back>← 一覧へ戻る</button>
       <section class="detail-hero">
-        ${card.type==='group'?'':art.has(card)?'<button class="goat-art detail-art" data-zoom aria-label="'+esc(card.ja)+'のカード画像を拡大"></button>':'<div class="card-blank '+card.type+'">画像<br>準備中</div>'}<div>
+        ${card.type==='group'?'':art.has(card)?'<button class="goat-art detail-art" data-zoom aria-label="'+esc(card.ja)+'のカード画像を拡大"></button>':chartThumb?'<div class="battle-detail-thumb" role="img" aria-label="'+esc(card.ja)+'のイラスト" style="'+esc(chartThumb)+'"></div>':'<div class="card-blank '+card.type+'">画像<br>準備中</div>'}<div>
         <p class="eyebrow">Goat Format · ${esc(card.section)}</p>
         <h1 tabindex="-1">${esc(card.ja)}</h1>
         <p class="detail-english" lang="en">${esc(card.en)}</p>
