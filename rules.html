@@ -7,6 +7,10 @@
   <meta name="description" content="ゴートフォーマットのデッキ構築、優先権、攻撃の巻き戻しを日本語で確認。画像付きダメージステップ表と出典も掲載。">
   <title>ゴートの基本ルール | ゴートフォーマット裁定</title>
   <link rel="stylesheet" href="./damage-step.css">
+  <link rel="stylesheet" href="./rules-guide.css">
+  <script src="./rules-index.js" defer></script>
+  <script src="./rules-scenarios.js" defer></script>
+  <script src="./rules-guide.js" defer></script>
 </head>
 <body id="top">
 <header>
@@ -14,22 +18,42 @@
   <p class="format">Goat Format ／ 2005年4月制限</p>
   <h1>ゴートの基本ルール</h1>
   <nav class="jump" aria-label="ルールの目次">
-    <a href="#setup">対戦の準備</a><a href="#effects">召喚・効果の発動</a><a href="#battle">戦闘</a><a href="#sources">資料・印刷用PDF</a>
+    <a href="#diagrams">実際のカードで盤面図解</a><a href="#setup">対戦の準備</a><a href="#effects">召喚・効果の発動</a><a href="#battle">戦闘</a><a href="#sources">資料・印刷用PDF</a>
   </nav>
 </header>
 <main>
+  <section id="diagrams" aria-labelledby="diagrams-heading">
+    <div class="guide-heading"><h2 id="diagrams-heading">盤面で学ぶゴートのルール</h2><p>盤面を１手ずつ進めて、発動のタイミングと処理後に残るカードを確認できます。</p></div>
+    <div class="guide-layout" id="rules-guide" hidden>
+      <nav class="topic-nav" aria-label="盤面図解のテーマ"><strong>図解を選ぶ</strong><div id="topic-links"></div><label class="topic-picker">図解を選ぶ<select id="topic-select"></select></label></nav>
+      <article class="lesson" aria-labelledby="lesson-question">
+        <p class="lesson-phase" id="lesson-phase"></p><h3 id="lesson-question"></h3><p class="setup" id="lesson-setup"></p>
+        <div class="branch-list" id="lesson-branches" aria-label="進行の比較" role="group"></div>
+        <div class="tableau" id="lesson-board" role="group" aria-label="対戦盤面"></div>
+        <p class="board-key"><span aria-hidden="true"></span>金枠はこの手順で注目する場所。カードをタップすると拡大できます。手札・墓地・除外には例に関係するカードを表示します。</p>
+        <div class="step-caption" aria-live="polite" aria-atomic="true"><p id="step-count"></p><h4 id="step-title"></h4><p id="step-explanation"></p></div>
+        <div class="step-controls"><button id="step-prev" type="button">← 前へ</button><div id="step-jumps" aria-label="手順を選ぶ" role="group"></div><button id="step-next" type="button">次へ →</button></div>
+        <div class="ruling-key"><h4>裁定のポイント</h4><p id="lesson-key"></p></div>
+        <div class="lesson-related"><h4>図解に登場するカード</h4><div id="lesson-cards"></div></div>
+        <p class="lesson-references" id="lesson-sources"></p>
+      </article>
+    </div>
+    <noscript><p>操作できる盤面の表示にはJavaScriptが必要です。以下の各項目でも基本ルールを確認できます。</p></noscript>
+  </section>
   <section class="stage" id="setup"><div class="stage-head"><h2>対戦の準備</h2></div>
     <div class="block"><h3>使用できるカードと禁止・制限</h3><p>基準は2005年4月の海外TCG禁止・制限リスト。カードプールには、その後に登場した『THE LOST MILLENNIUM』なども含まれます。北米の主要大会で2005年8月17日時点に使用できたカードが目安です。『CYBERNETIC REVOLUTION』と《イグザリオン・ユニバース》は標準ゴートの範囲外です。</p><a href="https://www.goatformat.com/cardpool.html">収録セット・禁止制限一覧（GoatFormat.com）</a></div>
     <div class="block"><h3>デッキ枚数と最初のドロー</h3><p>当時のメインデッキは40枚以上で、メイン・融合デッキともに上限はありません。サイドデッキは0枚または15枚です。最初の手札はお互いに5枚。先攻も最初のドローフェイズに1枚引きます。</p><p>紙の大会で融合デッキなどに独自の上限を設ける場合は、大会要項で確認してください。</p></div>
   </section>
   <section class="stage" id="effects"><div class="stage-head"><h2>召喚・効果の発動</h2></div>
-    <div class="block"><h3>召喚成功時の優先権</h3><p>誘発効果が発動しない場面では、召喚に成功したターンプレイヤーが先に起動効果を発動できます。例えば《同族感染ウィルス》は、相手が《激流葬》を発動する前に手札を捨てて効果を発動できます。相手はそれにチェーンできます。</p><p>《魔導戦士 ブレイカー》の召喚時は、魔力カウンターを置く誘発効果が先です。相手はカウンターが置かれる前に、その効果にチェーンできます。</p></div>
-    <div class="block"><h3>フィールド魔法の張り替え</h3><p>表側で適用されるフィールド魔法は両者合わせて1枚。相手が新しいフィールド魔法を発動し、正常に解決すると、それまでのフィールド魔法は破壊されます。新しい方を《サイクロン》で解決前に破壊した場合、それまでのカードは残ります。</p></div>
-    <div class="block"><h3>《王宮の弾圧》はいつ表にする？</h3><p>《スケープ・ゴート》にチェーンしてセット状態の《王宮の弾圧》を表にしても、その場で800LPを払って無効にする効果は使えません。この特殊召喚を止めるには、《スケープ・ゴート》の発動前から《王宮の弾圧》を表側表示にしておきます。</p></div>
+    <div class="block"><h3>召喚成功時の優先権</h3><p>誘発効果が発動しない場面では、召喚に成功したターンプレイヤーが先に起動効果を発動できます。例えば《同族感染ウィルス》は、相手が《激流葬》を発動する前に手札を捨てて効果を発動できます。相手はそれにチェーンできます。</p><p>《魔導戦士 ブレイカー》の召喚時は、魔力カウンターを置く誘発効果が先です。相手はカウンターが置かれる前に、その効果にチェーンできます。</p><a href="#priority">《破壊輪》を使うタイミングを比べる →</a></div>
+    <div class="block"><h3>フィールド魔法の張り替え</h3><p>表側で適用されるフィールド魔法は両者合わせて1枚。相手が新しいフィールド魔法を発動し、正常に解決すると、それまでのフィールド魔法は破壊されます。新しい方を《サイクロン》で解決前に破壊した場合、それまでのカードは残ります。</p><a href="#field-spell">２枚のフィールド魔法の行方を追う →</a></div>
+    <div class="block"><h3>デッキにサーチ先が残っていないとき</h3><p>《サンダー・ドラゴン》は同名カードがデッキに０枚でも発動できます。手札から捨てるコスト、手札に加える枚数、最後のシャッフルを順に確認できます。</p><a href="#empty-search">手札と墓地の３枚を追う →</a></div>
+    <div class="block"><h3>誘発条件を満たした順番</h3><p>《クリッター》をリリースして《炎帝テスタロス》を召喚した場合、２つの強制効果は同じチェーンに載ります。先に条件を満たした《クリッター》がチェーン１です。</p><a href="#trigger-order">手札を捨てる処理とサーチの順番を見る →</a></div>
+    <div class="block"><h3>《王宮の弾圧》はいつ表にする？</h3><p>《スケープ・ゴート》にチェーンしてセット状態の《王宮の弾圧》を表にしても、その場で800LPを払って無効にする効果は使えません。この特殊召喚を止めるには、《スケープ・ゴート》の発動前から《王宮の弾圧》を表側表示にしておきます。</p><a href="#oppression">羊トークンが出る場合と出ない場合を比べる →</a></div>
   </section>
   <section class="stage" id="battle"><div class="stage-head"><h2>戦闘</h2></div>
     <div class="block"><h3>攻撃の巻き戻し</h3><p>バトルステップ中に相手モンスターの数が変わるなどして巻き戻しが起きた場合、攻撃を改めて宣言します。いったん攻撃を取りやめ、別のモンスターで先に攻撃してから、元のモンスターで攻撃することもできます。新しい攻撃宣言には《炸裂装甲》を発動できます。</p><a href="./damage-step.html#battle">攻撃宣言・巻き戻しのカードを見る</a></div>
-    <div class="block"><h3>ダメージステップの進み方</h3><p>ゴートでは1回の戦闘を①～⑥に分けます。例えば、裏側の《聖なる魔術師》が攻撃されると、②で表になり、⑤でリバース効果を発動します。《キラー・トマト》が戦闘で破壊された場合は、⑥で墓地へ送られてから効果を発動します。</p><a class="utility" href="./damage-step.html">画像付きダメージステップ表を開く →</a></div>
+    <div class="block"><h3>ダメージステップの進み方</h3><p>ゴートでは1回の戦闘を①～⑥に分けます。例えば、裏側の《聖なる魔術師》が攻撃されると、②で表になり、⑤でリバース効果を発動します。《キラー・トマト》が戦闘で破壊された場合は、⑥で墓地へ送られてから効果を発動します。</p><a class="utility" href="#damage-order">《パーシアス》の戦闘を図解で見る →</a> <a class="utility" href="./damage-step.html">画像付きダメージステップ表を開く →</a></div>
   </section>
   <section class="stage" id="sources"><div class="stage-head"><h2>資料・印刷用PDF</h2></div>
     <div class="block" id="card-text"><h3>国内ルール資料とカードテキストの読み方</h3><p>「当時の国内版」は2005年8月までに国内で出た版の文面です。「ゴート当時の効果要約」は当時の処理を日本語で整理したものです。「現行日本語版（比較用）」には後年の変更が含まれるため、対戦には各カードのゴート裁定を使います。</p><p>国内の用語や処理は新エキスパートルール期を基準に調べます。初代マスタールール期の記録は、ゴート側と同じ処理を確認できた項目で参照し、該当箇所に出典を載せます。</p><p>カードページの「当時の国内資料との照合」には、国内の解説サイトや遊戯王カードWikiの保存版を掲載しています。リンクの日付はページの保存日です。FAQ本文に回答日が記録されている場合は、その日付も紹介します。国内資料とGoatFormat.comで処理が分かれる箇所は、ゴートで使う処理を明記しています。</p><ul><li><a href="https://yugioh-wiki.net/?%BF%B7%A5%A8%A5%AD%A5%B9%A5%D1%A1%BC%A5%C8%A5%EB%A1%BC%A5%EB">遊戯王カードWiki「新エキスパートルール」</a></li><li><a href="https://yugioh-wiki.net/?%A5%DE%A5%B9%A5%BF%A1%BC%A5%EB%A1%BC%A5%EB">遊戯王カードWiki「マスタールール」</a></li><li><a href="https://github.com/DawnbrandBots/yaml-yugi">日本語テキスト・カードデータの照合資料</a></li></ul></div>
@@ -39,7 +63,8 @@
     </div>
   </section>
 </main>
-<footer><a href="#top">基本ルールの目次へ ↑</a></footer>
+<dialog id="inspect-card" aria-labelledby="inspect-name"><h2 id="inspect-name"></h2><p id="inspect-pose"></p><div id="inspect-art"></div><a id="inspect-link"></a><form method="dialog"><button type="submit" autofocus>閉じる</button></form></dialog>
+<footer><p>盤面のカード画像は英語版を使用しています。画像提供元：<a href="https://ygoprodeck.com/">YGOPRODeck</a></p><a href="#top">基本ルールの目次へ ↑</a></footer>
 </body>
 </html>
 
